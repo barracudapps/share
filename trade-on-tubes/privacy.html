@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trade on Tubes – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Trade on Tubes (Barracud'Apps).">
+<style>
+:root { --bg: #FFF8EC; --text: #2A1E3F; --muted: #5B5278; --accent: #C2410C; --line: #E8DCCB; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1F1830; --text: #FFF8EC; --muted: #C9C1E6; --accent: #FDBA74; --line: #3A2E52; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+a { color: var(--accent); }
+table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; font-size: .9rem; }
+th, td { border: 1px solid var(--line); padding: .4rem .5rem; text-align: left; vertical-align: top; }
+hr { border: 0; border-top: 2px solid var(--line); margin: 3rem 0; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité de Trade on Tubes</h1>
+<p><em>En vigueur depuis le 1er décembre 2026.</em> <a href="#en">English version below</a>.</p>
+
+<p>Trade on Tubes est une bourse pédagogique de chaînes YouTube (jeu de simulation) éditée par <strong>Barracud'Apps</strong> (Belgique ; contact : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).
+Ce document explique quelles données sont utilisées, par qui et comment exercer vos droits. Il s'applique à
+l'application Android distribuée sur Google Play (<code>be.barracudapps.tradeontube</code>).</p>
+
+<h2>En bref</h2>
+<ul>
+<li><strong>Un compte est nécessaire</strong> (e-mail et mot de passe, ou connexion Google), géré par Google Firebase, plus un serveur exploité par l'éditeur pour le portefeuille et le marché.</li>
+<li>Le jeu est une <strong>simulation pédagogique : aucun argent réel</strong> n'est en jeu.</li>
+<li>Le profil, les amis, les messages et les photos du chat sont stockés sur les services Firebase de Google ; le portefeuille virtuel et les ordres sont stockés sur le serveur de l'éditeur.</li>
+<li>Les publicités sont des <strong>vidéos récompensées que vous déclenchez vous-même</strong>, fournies par Unity Ads.</li>
+<li>Vous pouvez <strong>demander la suppression de votre compte</strong> depuis les Réglages de l'application.</li>
+</ul>
+
+<h2>Données de compte, de profil et de jeu</h2>
+<table>
+<tr><th>Donnée</th><th>Où</th><th>Finalité</th></tr>
+<tr><td>Adresse e-mail, identifiant utilisateur (UID)</td><td>Firebase Authentication</td><td>Compte, connexion</td></tr>
+<tr><td>Pseudo, nom, genre, date de naissance, pays, avatar ou photo de profil (les champs hors pseudo sont facultatifs)</td><td>Firebase Realtime Database, Firebase Storage</td><td>Profil, classement, amis</td></tr>
+<tr><td>Amis, demandes d'amis, utilisateurs bloqués</td><td>Firebase</td><td>Fonctions sociales</td></tr>
+<tr><td>Messages et images envoyés dans le chat ; signalements et recours de modération</td><td>Firebase Firestore, Firebase Storage</td><td>Messagerie entre joueurs, modération</td></tr>
+<tr><td>Portefeuille virtuel (cash fictif, positions, ordres), objectifs, statut Pro</td><td>Serveur de l'éditeur (hébergé sur un serveur privé virtuel)</td><td>Fonctionnement du jeu</td></tr>
+<tr><td>Achats intégrés (identifiant de transaction, produit), vérifiés auprès de Google Play</td><td>Serveur de l'éditeur</td><td>Crédit des achats, prévention de la fraude</td></tr>
+<tr><td>Jeton de notification (FCM)</td><td>Firebase</td><td>Envoi de notifications</td></tr>
+</table>
+<p>Ces données ne servent qu'au fonctionnement du jeu ; l'éditeur ne les vend pas et ne les utilise pas pour la publicité. Les services Firebase appartiennent à Google : <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>. L'application n'utilise ni Firebase Analytics ni Crashlytics. Votre pseudo, votre avatar et votre classement sont visibles des autres joueurs ; vos messages ne sont visibles que de leurs destinataires.</p>
+
+<h2>Notifications</h2>
+<p>L'application peut envoyer des notifications (via Firebase Cloud Messaging) et des notifications locales de résumé de volume (quotidien, hebdomadaire ou désactivé, au choix dans les Réglages). Vous pouvez les refuser dans les réglages Android.</p>
+
+<h2>Publicité : données collectées par Unity Ads</h2>
+<p>Les publicités sont uniquement des vidéos récompensées, lancées à votre initiative (par exemple pour un objectif). Pour afficher, mesurer et sécuriser les publicités, le SDK Unity Ads intégré à l'application collecte
+et transmet à Unity (chiffré en transit, HTTPS) :</p>
+<table>
+<tr><th>Donnée</th><th>Finalités</th></tr>
+<tr><td>Identifiant publicitaire Android (AAID) et identifiants techniques Unity</td><td>Publicité, mesure d'audience publicitaire, lutte contre la fraude</td></tr>
+<tr><td>Adresse IP et position approximative qui en est déduite (pays, ville)</td><td>Publicité, lutte contre la fraude</td></tr>
+<tr><td>Interactions avec les publicités (affichages, clics)</td><td>Publicité, mesure</td></tr>
+<tr><td>Informations techniques sur l'appareil, diagnostics et journaux de plantage du SDK</td><td>Fonctionnement et performance du service publicitaire</td></tr>
+</table>
+<p>Le consentement aux publicités personnalisées vous est demandé juste avant la première publicité ; vous pouvez le modifier dans Réglages → Confidentialité. Si vous refusez les publicités personnalisées, l'application le transmet à Unity (paramètre de
+consentement RGPD) et seules des publicités non personnalisées sont affichées. Vous pouvez aussi
+réinitialiser ou supprimer votre identifiant publicitaire dans les réglages Android (Google → Annonces).
+Unity agit sous sa propre politique : <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a>.</p>
+
+<h2>Conservation et suppression de compte</h2>
+<p>Vos données sont conservées tant que votre compte existe. Pour supprimer votre compte : <strong>Réglages → Compte → Supprimer mon compte</strong> ; l'application ouvre un e-mail pré-rempli (avec votre identifiant) à nous envoyer. Vous pouvez aussi écrire directement à <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. Votre profil, votre portefeuille, vos messages et votre classement sont alors effacés définitivement sous 30 jours (compte d'authentification, Firebase et serveur de l'éditeur). Les données publicitaires sont conservées par Unity selon sa politique.</p>
+
+<h2>Vos droits</h2>
+<p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition et
+de retrait du consentement. Pour les données publicitaires, exercez-les auprès de Unity (lien ci-dessus) ou
+écrivez-nous à <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a> : nous transmettrons votre demande. Vous pouvez aussi saisir l'autorité de protection des données de votre pays
+(en Belgique : l'Autorité de protection des données, <a href="https://www.autoriteprotectiondonnees.be">autoriteprotectiondonnees.be</a>).</p>
+
+<h2>Enfants</h2>
+<p>L'application ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment de données les concernant.</p>
+
+<h2>Modifications</h2>
+<p>Toute modification de cette politique sera publiée sur cette page avec sa date d'entrée en vigueur.</p>
+
+
+<hr>
+
+<h1 id="en">Trade on Tubes – Privacy policy</h1>
+<p><em>Effective 1 December 2026.</em></p>
+<p>Trade on Tubes is an educational YouTube-channel stock-market simulation game published by <strong>Barracud'Apps</strong> (Belgium; contact: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).
+This policy applies to the Android app distributed on Google Play (<code>be.barracudapps.tradeontube</code>).</p>
+<ul>
+<li><strong>An account is required</strong> (e-mail and password, or Google sign-in), managed by Google Firebase, plus a server run by the publisher for the wallet and market.</li>
+<li>The game is an <strong>educational simulation: no real money</strong> is involved.</li>
+<li><strong>Data processed:</strong> e-mail and user ID (Firebase Authentication); nickname, optional name, gender, birth date, country, avatar or profile photo, friends and blocked users, chat messages and images, moderation reports (Firebase Realtime Database, Firestore, Storage); virtual wallet, orders, objectives and Pro status, and in-app purchase transaction IDs (publisher's server); notification token (Firebase Cloud Messaging). Used only to run the game; not sold, not used for advertising. Google/Firebase policy: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>. No Firebase Analytics or Crashlytics.</li>
+<li>Notifications: push (Firebase Cloud Messaging) and local volume digests (daily, weekly or off, in Settings).</li>
+<li>Ads are rewarded videos only, started by you. The Unity SDK collects and sends to Unity, encrypted in transit: the Android advertising ID and Unity technical identifiers; IP address and the approximate location derived from it; ad interactions; device information, diagnostics and SDK crash logs. Purposes: advertising, ad measurement, fraud prevention and service performance. You are asked for consent to personalised ads just before the first ad; you can change it in Settings → Privacy. If you decline, only non-personalised ads are shown. You can reset or delete your advertising ID in Android settings. Unity's policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a>.</li>
+<li><strong>Retention and deletion:</strong> data is kept while your account exists. Settings → Account → Delete my account opens a pre-filled e-mail to send us; you can also write to <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. Your profile, wallet, messages and ranking are then permanently erased within 30 days.</li>
+<li>GDPR rights (access, rectification, erasure, objection, withdrawal of consent): write to <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a> or contact Unity for ad data. You may complain to your data protection authority (Belgium: <a href="https://www.autoriteprotectiondonnees.be">autoriteprotectiondonnees.be</a>).</li>
+<li>Not directed at children under 13.</li>
+</ul>
+</main>
+</body>
+</html>

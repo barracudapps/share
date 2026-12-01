@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alcolit – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Alcolit (Barracud'Apps).">
+<style>
+:root { --bg: #FFF8EC; --text: #2A1E3F; --muted: #5B5278; --accent: #C2410C; --line: #E8DCCB; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1F1830; --text: #FFF8EC; --muted: #C9C1E6; --accent: #FDBA74; --line: #3A2E52; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+a { color: var(--accent); }
+table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; font-size: .9rem; }
+th, td { border: 1px solid var(--line); padding: .4rem .5rem; text-align: left; vertical-align: top; }
+hr { border: 0; border-top: 2px solid var(--line); margin: 3rem 0; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité de Alcolit</h1>
+<p><em>En vigueur depuis le 1er décembre 2026.</em> <a href="#en">English version below</a>.</p>
+
+<p>Alcolit est une application d'estimation d'alcoolémie éditée par <strong>Barracud'Apps</strong> (Belgique ; contact : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).
+Ce document explique quelles données sont utilisées, par qui et comment exercer vos droits. Il s'applique à
+l'application Android distribuée sur Google Play (<code>com.barracudapps.bappsalcolit</code>).</p>
+
+<h2>En bref</h2>
+<ul>
+<li><strong>Un compte est nécessaire</strong> (e-mail et mot de passe, ou connexion Google), géré par Google Firebase. Vos données de profil et vos soirées sont enregistrées dans votre compte (Firebase Firestore).</li>
+<li>Le calcul d'alcoolémie est une <strong>estimation indicative</strong>, pas un avis médical ni une mesure : ne conduisez jamais sur la seule foi de cette estimation.</li>
+<li>La caméra sert uniquement à scanner des codes-barres <strong>sur votre appareil</strong> ; aucune image n'est envoyée ni conservée par l'éditeur.</li>
+<li>Les publicités sont des <strong>vidéos récompensées que vous déclenchez vous-même</strong> (page « Nous soutenir »), fournies par Unity Ads.</li>
+<li>Vous pouvez <strong>supprimer votre compte</strong> depuis l'écran de profil de l'application.</li>
+</ul>
+
+<h2>Données de votre compte et de votre profil</h2>
+<p>À la création du compte et dans votre profil, l'application traite : adresse e-mail et identifiant utilisateur (Firebase Authentication) ;
+nom ou pseudo, sexe, date de naissance, poids, taille, date d'obtention du permis et pays de conduite (utilisés pour estimer l'alcoolémie et déterminer la limite légale) ;
+vos soirées (boissons consommées, heures, taux estimé), vos boissons favorites, vos badges et vos préférences. Ces données sont enregistrées dans Firebase Firestore
+(Google) sous votre identifiant, uniquement pour faire fonctionner l'application ; l'éditeur ne les utilise ni pour la publicité ni à d'autres fins, et ne les partage pas.
+Si vous utilisez la connexion Google, Google fournit à l'application votre identité de compte Google (selon vos réglages Google). Politique de Google/Firebase : <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.</p>
+
+<h2>Données traitées sur votre appareil</h2>
+<ul>
+<li><strong>Caméra</strong> : scan des codes-barres de boissons, traité localement. Vous pouvez aussi prendre ou choisir des photos de soirée : elles sont stockées <strong>uniquement sur votre téléphone</strong>.</li>
+<li><strong>Notifications</strong> : rappels et messages de félicitations ou de prudence, planifiés <strong>localement</strong> sur votre appareil (aucun serveur de notifications) ; vous pouvez les désactiver.</li>
+<li><strong>Catalogue de boissons</strong> : embarqué dans l'application (données Open Food Facts, licence ODbL). Pour afficher la photo d'une bouteille, l'application interroge l'API Open Food Facts avec le code-barres du produit : le service reçoit donc votre adresse IP, mais aucune donnée de compte.</li>
+<li>Votre choix de consentement publicitaire est enregistré localement.</li>
+</ul>
+
+<h2>Publicité : données collectées par Unity Ads</h2>
+<p>Les publicités sont uniquement des vidéos récompensées, lancées à votre initiative. Pour afficher, mesurer et sécuriser les publicités, le SDK Unity Ads intégré à l'application collecte
+et transmet à Unity (chiffré en transit, HTTPS) :</p>
+<table>
+<tr><th>Donnée</th><th>Finalités</th></tr>
+<tr><td>Identifiant publicitaire Android (AAID) et identifiants techniques Unity</td><td>Publicité, mesure d'audience publicitaire, lutte contre la fraude</td></tr>
+<tr><td>Adresse IP et position approximative qui en est déduite (pays, ville)</td><td>Publicité, lutte contre la fraude</td></tr>
+<tr><td>Interactions avec les publicités (affichages, clics)</td><td>Publicité, mesure</td></tr>
+<tr><td>Informations techniques sur l'appareil, diagnostics et journaux de plantage du SDK</td><td>Fonctionnement et performance du service publicitaire</td></tr>
+</table>
+<p>Le consentement aux publicités personnalisées vous est demandé à la première ouverture de la page « Nous soutenir ». Si vous refusez les publicités personnalisées, l'application le transmet à Unity (paramètre de
+consentement RGPD) et seules des publicités non personnalisées sont affichées. Vous pouvez aussi
+réinitialiser ou supprimer votre identifiant publicitaire dans les réglages Android (Google → Annonces).
+Unity agit sous sa propre politique : <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a>.</p>
+
+<h2>Partage, conservation et suppression</h2>
+<p>L'éditeur ne vend ni ne loue vos données. Elles sont hébergées par Google (Firebase) et conservées tant que votre compte existe. Dans l'application, <strong>Profil → supprimer mon compte</strong>
+supprime votre fiche de profil et votre compte d'authentification. Si vous souhaitez en plus l'effacement complet de l'historique associé (soirées, favoris, badges), écrivez-nous à <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a> en indiquant l'e-mail de votre compte. Les données publicitaires sont conservées par Unity selon sa politique ; les données locales restent sur votre téléphone jusqu'à désinstallation ou effacement des données de l'application.</p>
+
+<h2>Vos droits</h2>
+<p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition et
+de retrait du consentement. Pour les données publicitaires, exercez-les auprès de Unity (lien ci-dessus) ou
+écrivez-nous à <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a> : nous transmettrons votre demande. Vous pouvez aussi saisir l'autorité de protection des données de votre pays
+(en Belgique : l'Autorité de protection des données, <a href="https://www.autoriteprotectiondonnees.be">autoriteprotectiondonnees.be</a>).</p>
+
+<h2>Public</h2>
+<p>L'application concerne la consommation d'alcool et s'adresse aux adultes. Elle ne s'adresse pas aux enfants de moins de 13 ans.</p>
+
+<h2>Modifications</h2>
+<p>Toute modification de cette politique sera publiée sur cette page avec sa date d'entrée en vigueur.</p>
+
+
+<hr>
+
+<h1 id="en">Alcolit – Privacy policy</h1>
+<p><em>Effective 1 December 2026.</em></p>
+<p>Alcolit is an alcohol-level estimation app published by <strong>Barracud'Apps</strong> (Belgium; contact: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).
+This policy applies to the Android app distributed on Google Play (<code>com.barracudapps.bappsalcolit</code>).</p>
+<ul>
+<li><strong>An account is required</strong> (e-mail and password, or Google sign-in), managed by Google Firebase. Your profile data and evenings are stored in your account (Firebase Firestore).</li>
+<li>The blood-alcohol figure is an <strong>indicative estimate</strong>, not medical advice nor a measurement. Never drive based on this estimate alone.</li>
+<li><strong>Data processed:</strong> e-mail and user ID; name or nickname, sex, birth date, weight, height, driving-licence date and country; your evenings (drinks, times, estimated level), favourites, badges and preferences. Used only to run the app; not used for advertising, not shared. Google/Firebase policy: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.</li>
+<li><strong>On your device:</strong> the camera scans barcodes locally (nothing is sent or kept by the publisher); evening photos stay on your phone; reminders are local notifications (no notification server); the drink catalogue is built in (Open Food Facts, ODbL). To show a bottle photo, the app queries the Open Food Facts API with the product barcode, so that service receives your IP address but no account data.</li>
+<li>Ads are rewarded videos only, started by you. The Unity SDK collects and sends to Unity, encrypted in transit: the Android advertising ID and Unity technical identifiers; IP address and the approximate location derived from it; ad interactions; device information, diagnostics and SDK crash logs. Purposes: advertising, ad measurement, fraud prevention and service performance. You are asked for consent to personalised ads when you first open the “Support us” page. If you decline, only non-personalised ads are shown. You can reset or delete your advertising ID in Android settings. Unity's policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a>.</li>
+<li><strong>Deletion:</strong> Profile → delete my account removes your profile record and authentication account in the app. For complete erasure of the associated history (evenings, favourites, badges) write to <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a> with your account e-mail. Data is kept while your account exists.</li>
+<li>The publisher does not sell your data. GDPR rights (access, rectification, erasure, objection, withdrawal of consent): write to <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a> or contact Unity for ad data. You may complain to your data protection authority (Belgium: <a href="https://www.autoriteprotectiondonnees.be">autoriteprotectiondonnees.be</a>).</li>
+<li>The app concerns alcohol and is intended for adults; not directed at children under 13.</li>
+</ul>
+</main>
+</body>
+</html>
