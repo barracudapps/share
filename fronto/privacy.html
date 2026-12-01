@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fronto – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de Fronto, jeu de soirée « Qui suis-je ? » de Barracud'Apps.">
+<style>
+:root { --bg: #FFF8EC; --text: #1E1446; --muted: #5B5278; --accent: #5B3FD6; --line: #E6DDF5; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1E1446; --text: #FFF8EC; --muted: #C9C1E6; --accent: #FFC93C; --line: #3A2E6E; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; margin-top: 2.5rem; }
+h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+a { color: var(--accent); }
+table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; font-size: .9rem; }
+th, td { border: 1px solid var(--line); padding: .4rem .5rem; text-align: left; vertical-align: top; }
+hr { border: 0; border-top: 2px solid var(--line); margin: 3rem 0; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1 id="politique-de-confidentialité-de-fronto">Politique de
+confidentialité de Fronto</h1>
+<p><em>En vigueur depuis le 1er décembre 2026.</em> <a
+href="#fronto-privacy-policy">English version below</a>.</p>
+<p>Fronto (« Qui suis-je ? » de soirée) est un jeu édité par
+<strong>Barracud'Apps</strong> (contact : <a
+href="mailto:barracudapps@gmail.com"><span>barracudapps@gmail.com</span></a>).
+Ce document explique quelles données l'application utilise, où elles
+restent et comment les effacer. Il s'applique à l'application Android
+(Google Play) et aux applications pour ordinateur.</p>
+<h2 id="en-bref">En bref</h2>
+<ul>
+<li><strong>Aucun compte, aucun serveur Fronto.</strong> L'éditeur ne
+reçoit aucune donnée. Pas d'outil de mesure d'audience ni de rapport de
+plantage.</li>
+<li>Les parties se jouent <strong>sur le réseau local</strong> (même
+Wi-Fi ou point d'accès), avec des échanges <strong>chiffrés</strong>
+entre les téléphones.</li>
+<li><strong>Mode détection</strong> : le micro est analysé <strong>sur
+le téléphone, en mémoire</strong>. <strong>Aucun son n'est enregistré ni
+transmis</strong> ; seul le mot interdit repéré (et son niveau sonore)
+est signalé à l'hôte de la partie.</li>
+<li>La seule exception au « tout local » est la <strong>publicité Unity
+Ads</strong>, jamais en mode famille (voir plus bas).</li>
+</ul>
+<h2 id="données-utilisées">Données utilisées</h2>
+<table>
+<thead>
+<tr>
+<th>Donnée</th>
+<th>Pourquoi</th>
+<th>Où elle reste</th>
+<th>Durée</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prénom et avatar choisis dans l'app</td>
+<td>Afficher le joueur aux autres pendant une partie</td>
+<td>Stockage privé de l'application</td>
+<td>Jusqu'à « Effacer mes données » ou la désinstallation</td>
+</tr>
+<tr>
+<td>Réglages (difficulté, modes, manches, langue) et choix de
+publicité</td>
+<td>Retrouver ses préférences</td>
+<td>Stockage privé de l'application</td>
+<td>Idem</td>
+</tr>
+<tr>
+<td>Deck (cartes déjà vues, dates, nombre de tirages)</td>
+<td>Écran « Mon deck »</td>
+<td>Stockage privé de l'application</td>
+<td>Idem</td>
+</tr>
+<tr>
+<td>Son du micro (mode détection seulement, pendant les manches)</td>
+<td>Repérer les mots interdits de la carte du joueur dont c'est le
+tour</td>
+<td><strong>Mémoire vive</strong> du téléphone : un tampon de quelques
+secondes, écrasé en continu, sert à mesurer le niveau sonore du mot
+reconnu</td>
+<td>Jamais écrit sur le stockage ; effacé à l'arrêt de l'écoute</td>
+</tr>
+<tr>
+<td>Image de la caméra (scan du QR code pour rejoindre une partie)</td>
+<td>Lire le code d'invitation</td>
+<td>Mémoire de l'appareil, image par image</td>
+<td>Effacée aussitôt</td>
+</tr>
+<tr>
+<td>Dernière partie rejointe (adresse IP locale et port de l'hôte, code
+à 4 chiffres, jeton de reprise)</td>
+<td>Bouton « Reprendre » si l'application a été fermée pendant une
+partie</td>
+<td>Stockage privé de l'application</td>
+<td>Effacée en quittant la partie, en créant une partie ou par « Effacer
+mes données » ; ignorée après 6 heures</td>
+</tr>
+</tbody>
+</table>
+<p>Fronto ne collecte ni localisation, ni contacts, ni adresse e-mail,
+ni numéro de téléphone. L'identifiant publicitaire n'est utilisé que par
+Unity Ads, hors mode famille.</p>
+<h2 id="mode-détection-des-mots-interdits">Mode détection des mots
+interdits</h2>
+<p>Quand l'hôte active ce mode, chaque téléphone demande l'autorisation
+d'utiliser le micro, après avoir expliqué pourquoi. Refuser ne bloque
+pas la partie : ce téléphone ne participe simplement pas à la
+détection.</p>
+<ul>
+<li>La reconnaissance vocale (Vosk, modèle français) fonctionne
+<strong>hors ligne</strong>, sur le téléphone. Elle ne cherche que les
+quelques mots interdits de la carte en jeu.</li>
+<li>Le modèle vocal (environ 40 Mo) est téléchargé <strong>depuis Google
+Play</strong> la première fois que le mode est activé ; aucune donnée
+personnelle n'est envoyée pour cela.</li>
+<li>Ce qui sort du téléphone, uniquement vers l'appareil hôte de la
+partie : le mot repéré, son niveau sonore (en dB) et le délai depuis
+qu'il a été prononcé, ainsi que l'état « micro actif ou non » (sans lui,
+aucune pénalité n'est donnée). L'hôte compare les niveaux reçus pour
+savoir qui a parlé. <strong>Aucun enregistrement, aucune transcription
+des conversations.</strong></li>
+<li>Un indicateur « micro actif » est affiché sur l'écran de jeu tant
+que le micro écoute. L'écoute s'arrête hors des manches et quand on
+quitte la partie.</li>
+</ul>
+<h2 id="parties-sur-le-réseau-local">Parties sur le réseau local</h2>
+<ul>
+<li>L'appareil hôte annonce la partie sur le réseau local (nom de la
+partie, prénom de l'hôte, nombre de joueurs, partie ouverte ou non) pour
+qu'elle apparaisse chez les autres. Cette annonce (balise UDP) n'est
+<strong>pas chiffrée</strong> : tout appareil du même réseau local peut
+lire le nom de la partie et le prénom de l'hôte.</li>
+<li>Les appareils échangent, <strong>chiffrés</strong> (code de partie à
+4 chiffres, SPAKE2 et ChaCha20-Poly1305), uniquement sur le réseau local
+: prénoms et avatars, réglages de la partie, cartes tirées, tours,
+points, pénalités et, en mode détection, les événements décrits
+ci-dessus.</li>
+<li>Rien ne passe par Internet ; tout disparaît à la fin de la partie
+(sauf le deck de chaque appareil, conservé localement).</li>
+</ul>
+<h2 id="autorisations">Autorisations</h2>
+<ul>
+<li><strong>Micro</strong> : seulement pour le mode détection, demandé
+au moment où il sert.</li>
+<li><strong>Caméra</strong> : seulement pour scanner le QR code
+d'invitation (on peut aussi taper le code).</li>
+<li><strong>Réseau / Wi-Fi</strong> et, à partir d'Android 17,
+<strong>accès au réseau local</strong> (demandé au moment d'héberger ou
+de rejoindre) : trouver, héberger et rejoindre les parties ; Google Play
+(modèle vocal) ; publicité. L'hôte n'accepte que les connexions venant
+du réseau local.</li>
+<li><strong>Vibration</strong> : signaler son tour, une pénalité, une
+carte trouvée.</li>
+</ul>
+<h2 id="services-tiers">Services tiers</h2>
+<ul>
+<li><strong>Google Play</strong> télécharge, installe et met à jour
+l'application et son modèle vocal, selon la <a
+href="https://policies.google.com/privacy">politique de confidentialité
+de Google</a>.</li>
+<li><strong>Unity Ads</strong> (Unity Technologies) affiche une
+publicité discrète, jamais sur l'écran de jeu ni pendant une manche, au
+plus un interstitiel toutes les deux manches. Au premier lancement,
+Fronto demande si vous acceptez une publicité personnalisée (modifiable
+dans les réglages). Unity reçoit alors des informations techniques sur
+l'appareil (modèle, système, langue, adresse IP, identifiant
+publicitaire si la publicité personnalisée est acceptée) et les
+interactions avec les publicités, selon sa <a
+href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique
+de confidentialité</a>. Le SDK Unity n'est <strong>jamais démarré au
+lancement de l'application</strong> : il n'est initialisé qu'au
+lancement d'une partie hors mode famille. <strong>Dans une session en
+mode famille, aucune publicité n'est demandée ni affichée</strong> et le
+SDK n'est pas initialisé (s'il l'a déjà été par une partie précédente,
+il n'est plus sollicité).</li>
+<li><strong>Synthèse vocale</strong> (mode intellectuel) : celle du
+téléphone ; selon le moteur installé par le fabricant, la lecture peut
+être faite en ligne par ce moteur.</li>
+</ul>
+<h2 id="vos-droits-et-leffacement">Vos droits et l'effacement</h2>
+<p>Les données de jeu ne quittent pas vos appareils (hors publicité) :
+l'éditeur n'en détient aucune copie. Vous en gardez la maîtrise :</p>
+<ul>
+<li><strong>Réglages → Effacer mes données</strong> supprime prénom,
+réglages, deck et dernière partie ;</li>
+<li>désinstaller l'application efface son stockage, modèle vocal compris
+;</li>
+<li>l'autorisation micro se retire à tout moment dans les réglages
+Android.</li>
+</ul>
+<p>Pour toute question ou pour exercer un droit, écrivez à <a
+href="mailto:barracudapps@gmail.com"><span>barracudapps@gmail.com</span></a>.
+Vous pouvez aussi saisir l'autorité de protection des données de votre
+pays (en Belgique, l'Autorité de protection des données ; en France, la
+CNIL).</p>
+<h2 id="public-et-mode-famille">Public et mode famille</h2>
+<p>Fronto s'adresse aux personnes de <strong>13 ans et plus</strong>. Le
+<strong>mode famille</strong> (réglé par l'hôte) permet de jouer avec
+des plus jeunes : cartes tout public, aucune pénalité et <strong>aucune
+publicité</strong> (pas de demande d'annonce, pas d'identifiant
+publicitaire). Fronto ne collecte sciemment aucune donnée d'enfant.</p>
+<h2 id="modifications">Modifications</h2>
+<p>Toute modification de cette politique est publiée dans ce fichier,
+avec sa date.</p>
+<hr />
+<h1 id="fronto-privacy-policy">Fronto privacy policy</h1>
+<p><em>Effective December 1, 2026.</em></p>
+<p>Fronto ("Who am I?" party game) is published by
+<strong>Barracud'Apps</strong> (contact: <a
+href="mailto:barracudapps@gmail.com"><span>barracudapps@gmail.com</span></a>).
+This policy covers the Android app (Google Play) and the desktop
+apps.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li><strong>No account, no Fronto server.</strong> The publisher
+receives no data. No analytics, no crash reporting.</li>
+<li>Games are played <strong>on the local network</strong> (same Wi-Fi
+or hotspot); traffic between phones is <strong>encrypted</strong>.</li>
+<li><strong>Detection mode</strong>: the microphone is analysed
+<strong>on the phone, in memory</strong>. <strong>No audio is ever
+recorded or transmitted</strong>; only the detected forbidden word (and
+its sound level) is reported to the game host.</li>
+<li>The only exception to "everything stays local" is <strong>Unity
+Ads</strong> advertising, never in family mode.</li>
+</ul>
+<h2 id="data-used">Data used</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Purpose</th>
+<th>Where it stays</th>
+<th>Retention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First name and avatar</td>
+<td>Show the player to others during a game</td>
+<td>App-private storage</td>
+<td>Until "Erase my data" or uninstall</td>
+</tr>
+<tr>
+<td>Settings and ad choice</td>
+<td>Remember preferences</td>
+<td>App-private storage</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Deck (cards seen, dates, count)</td>
+<td>"My deck" screen</td>
+<td>App-private storage</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Microphone audio (detection mode only, during rounds)</td>
+<td>Spot the forbidden words of the current player's card</td>
+<td><strong>RAM only</strong>: a few-second ring buffer, continuously
+overwritten, used to measure the level of the recognised word</td>
+<td>Never written to storage; cleared when listening stops</td>
+</tr>
+<tr>
+<td>Camera image (QR code scan to join)</td>
+<td>Read the invitation code</td>
+<td>Device memory, frame by frame</td>
+<td>Discarded immediately</td>
+</tr>
+<tr>
+<td>Last joined game (host's local IP and port, 4-digit code, resume
+token)</td>
+<td>"Resume" button if the app was closed during a game</td>
+<td>App-private storage</td>
+<td>Erased when leaving the game, hosting a game or with "Erase my
+data"; ignored after 6 hours</td>
+</tr>
+</tbody>
+</table>
+<h2 id="detection-mode">Detection mode</h2>
+<p>Each phone asks for microphone permission, after explaining why, when
+the host enables this mode; refusing only means that phone does not take
+part in detection. Speech recognition (Vosk, French model) runs
+<strong>offline</strong>. The ~40 MB voice model is downloaded
+<strong>from Google Play</strong> the first time. Only the detected
+word, its level (dB), its age and whether the microphone is listening
+(no penalty otherwise) are sent, to the host device only. <strong>No
+recording, no transcript.</strong> A "mic on" indicator is shown while
+listening; listening stops outside rounds.</p>
+<h2 id="local-network-games">Local network games</h2>
+<p>The host announces the game on the local network (game name, host's
+first name, player count, open or not); this UDP beacon is <strong>not
+encrypted</strong>, so any device on the same local network can read the
+game name and the host's first name. Devices exchange,
+<strong>encrypted</strong> (4-digit game code, SPAKE2,
+ChaCha20-Poly1305), names and avatars, settings, cards, turns, points,
+penalties and detection events. Nothing goes through the Internet.</p>
+<h2 id="permissions">Permissions</h2>
+<p>Microphone (detection mode only), camera (QR scan only),
+network/Wi-Fi and, from Android 17, local network access (asked when
+hosting or joining; the host only accepts local-network connections),
+vibration.</p>
+<h2 id="third-party-services">Third-party services</h2>
+<p>Google Play (app and voice model, <a
+href="https://policies.google.com/privacy">Google privacy policy</a>).
+Unity Ads, outside family mode (the SDK is never started at app launch,
+only when a non-family game starts; no ad is requested or shown in a
+family session), never on the game screen or during a round, with a
+consent choice at first launch (changeable in settings); Unity receives
+technical device data, IP address, advertising ID if personalised ads
+are accepted, and ad interactions (<a
+href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity
+privacy policy</a>). The device's own text-to-speech engine reads facts
+aloud in "intellectual" mode.</p>
+<h2 id="your-rights-and-deletion">Your rights and deletion</h2>
+<p>Use <strong>Settings → Erase my data</strong> ("Effacer mes
+données"), uninstall the app, or revoke the microphone permission in
+Android settings. Questions: <a
+href="mailto:barracudapps@gmail.com"><span>barracudapps@gmail.com</span></a>;
+you may also contact your data protection authority.</p>
+<h2 id="audience-and-family-mode">Audience and family mode</h2>
+<p>Fronto is intended for people <strong>aged 13 and over</strong>.
+<strong>Family mode</strong> (set by the host) lets you play with
+younger people: all-ages cards, no penalties and <strong>no
+advertising</strong> (no ad request, no advertising ID). Fronto does not
+knowingly collect any data from children.</p>
+<h2 id="changes">Changes</h2>
+<p>Changes are published in this file with their date.</p>
+
+</main>
+</body>
+</html>
