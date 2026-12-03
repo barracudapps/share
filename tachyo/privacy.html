@@ -30,6 +30,7 @@ em { color: var(--muted); }
 <strong>Tachyo n'est pas un instrument de mesure homologué</strong> et ne doit pas servir à verbaliser ni à juger d'une infraction.</p>
 
 <h2>En bref</h2>
+<p><em>Version Google Play. La version GitHub, gratuite, contient des publicités Unity : voir la section « Version GitHub » plus bas.</em></p>
 <ul>
 <li><strong>Aucune donnée n'est collectée, aucune donnée n'est envoyée à l'éditeur ou à un tiers.</strong> Pas de compte, pas de serveur, pas de publicité, pas d'achat intégré, pas de SDK tiers ni d'outil de mesure d'audience.</li>
 <li>L'image de la caméra est analysée <strong>sur l'appareil</strong> et n'est jamais transmise.</li>
@@ -56,6 +57,25 @@ données de l'application, en utilisant « Effacer l'historique » dans les rég
 <p>Ne filmez pas et ne diffusez pas de personnes ou de plaques d'immatriculation identifiables sans leur consentement, et respectez la loi de votre pays sur
 l'image et la vidéosurveillance. L'option « Flouter hors de la zone de mesure » aide à protéger les passants.</p>
 
+<h2>Version GitHub (gratuite, avec publicités)</h2>
+<p>Les paragraphes ci-dessus décrivent la version distribuée sur Google Play. La version complète et <strong>gratuite</strong> publiée sur
+GitHub (APK des releases du dépôt <code>barracudapps/tachyo</code>) contient en plus des publicités <strong>Unity Ads</strong> (Unity Technologies), qui la financent :
+une bannière en bas de la galerie et de l'historique, et un interstitiel au plus une fois toutes les 5 minutes, après l'enregistrement d'une mesure. Avant toute initialisation du SDK, l'application vous demande de choisir des publicités personnalisées ou non personnalisées
+(consentement RGPD) ; ce choix est modifiable à tout moment dans les réglages, et aucune publicité n'est chargée tant que vous n'avez pas choisi.
+L'éditeur n'exploite aucun serveur et ne reçoit rien : c'est le SDK Unity qui collecte et transmet à Unity (chiffré en transit, HTTPS) :</p>
+<table>
+<tr><th>Donnée</th><th>Finalités</th></tr>
+<tr><td>Identifiant publicitaire Android (AAID) et identifiants techniques Unity</td><td>Publicité, mesure d'audience publicitaire, lutte contre la fraude</td></tr>
+<tr><td>Adresse IP et position approximative qui en est déduite (pays, ville)</td><td>Publicité, lutte contre la fraude</td></tr>
+<tr><td>Interactions avec les publicités (affichages, clics)</td><td>Publicité, mesure</td></tr>
+<tr><td>Informations techniques sur l'appareil, diagnostics et journaux de plantage du SDK</td><td>Fonctionnement et performance du service publicitaire</td></tr>
+</table>
+<p>Aucune publicité n'est affichée pendant la visée ni la mesure ; vos images de caméra, mesures et photos ne sont jamais transmises à Unity. Si vous choisissez des publicités non personnalisées, l'application le transmet à Unity (paramètre de consentement) et seules des publicités non
+personnalisées sont affichées. Vous pouvez aussi réinitialiser ou supprimer votre identifiant publicitaire dans les réglages Android (Google, Annonces).
+Cette version déclare l'autorisation d'accès au réseau et l'identifiant publicitaire, absents de la version Google Play, uniquement pour ces publicités.
+Unity agit sous sa propre politique : <a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a>.
+La version Google Play ne contient aucun SDK publicitaire.</p>
+
 <h2>Vos droits</h2>
 <p>L'éditeur ne détenant aucune donnée vous concernant, il n'y a rien à consulter, rectifier ou effacer côté éditeur.
 Pour toute question : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. Vous pouvez aussi saisir l'autorité de protection des
@@ -77,6 +97,7 @@ données de votre pays (en Belgique : <a href="https://www.autoriteprotectiondon
 <strong>Tachyo is not a certified measuring instrument</strong> and must not be used to issue fines or judge a traffic offence.</p>
 
 <h2>In short</h2>
+<p><em>Google Play version. The free GitHub version contains Unity ads: see the “GitHub version” section below.</em></p>
 <ul>
 <li><strong>No data is collected and no data is sent to the publisher or to any third party.</strong> No account, no server, no ads, no in-app purchases, no third-party SDK or analytics.</li>
 <li>The camera image is analysed <strong>on the device</strong> and is never transmitted.</li>
@@ -102,6 +123,24 @@ are only shared if you decide so (Android share sheet, CSV export). Everything i
 <h2>Privacy of other people</h2>
 <p>Do not film or share identifiable people or license plates without their consent, and comply with your country's laws on images and video surveillance.
 The "Blur outside the measuring zone" option helps protect bystanders.</p>
+
+<h2>GitHub version (free, with ads)</h2>
+<p>The sections above describe the version distributed on Google Play. The complete and <strong>free</strong> version published on GitHub (APK in the
+releases of <code>barracudapps/tachyo</code>) additionally contains <strong>Unity Ads</strong> (Unity Technologies) advertising, which funds it:
+a banner at the bottom of the gallery and history screens, and an interstitial at most once every 5 minutes, after a measurement is saved. Before the SDK is initialised, the app asks you to choose personalised or non-personalised ads (GDPR consent); you can change this at any time in the
+settings, and no ad is loaded until you have chosen. The publisher runs no server and receives nothing: the Unity SDK itself collects and sends to Unity
+(encrypted in transit, HTTPS):</p>
+<table>
+<tr><th>Data</th><th>Purposes</th></tr>
+<tr><td>Android advertising ID (AAID) and Unity technical identifiers</td><td>Advertising, ad measurement, fraud prevention</td></tr>
+<tr><td>IP address and the approximate location derived from it (country, city)</td><td>Advertising, fraud prevention</td></tr>
+<tr><td>Interactions with ads (impressions, clicks)</td><td>Advertising, measurement</td></tr>
+<tr><td>Technical device information, SDK diagnostics and crash logs</td><td>Operation and performance of the ad service</td></tr>
+</table>
+<p>No ad is shown while aiming or measuring; your camera images, measurements and photos are never sent to Unity. If you choose non-personalised ads, the app passes this to Unity (consent parameter) and only non-personalised ads are shown. You can also reset or delete
+your advertising ID in Android settings (Google, Ads). This version declares the network-access permission and the advertising ID, absent from the Google Play
+version, only for these ads. Unity acts under its own policy: <a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a>.
+The Google Play version contains no advertising SDK.</p>
 
 <h2>Your rights</h2>
 <p>Since the publisher holds no data about you, there is nothing to access, correct or delete on the publisher's side. For any question:
