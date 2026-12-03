@@ -1,0 +1,7 @@
+.fg { text-align: left; max-width: 38rem; }
+.fg .logo, .fg h1 { text-align: center; }
+.fg input { font: inherit; padding: .7rem; border-radius: .7rem; border: 1px solid var(--line); background: #fff; color: #1d1424; width: 100%; margin-bottom: .5rem; }
+.fg ul { list-style: none; margin: 0; padding: 0; }
+.fg li { display: flex; gap: .6rem; justify-content: space-between; padding: .45rem 0; border-bottom: 1px solid var(--line); }
+.fg li small { color: var(--muted); }
+.fg .q { font-weight: 700; white-space: nowrap; }
