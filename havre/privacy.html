@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Havre – Politique de confidentialité / Privacy policy</title>
+<meta name="description" content="Politique de confidentialité de l'application Havre (Barracud'Apps) / Privacy policy of the Havre app.">
+<style>
+:root { --bg: #f4f6f8; --text: #0f1b2a; --muted: #44546a; --accent: #0b5cad; --line: #c5ced8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0c131c; --text: #f2f6fa; --muted: #b2c0cf; --accent: #6cb4ff; --line: #36485c; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; } h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+a { color: var(--accent); } hr { border: 0; border-top: 2px solid var(--line); margin: 3rem 0; } .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<p><a href="#en">English version below</a></p>
+<h1 id="fr">Havre : politique de confidentialité</h1>
+<p class="muted">Dernière mise à jour : 3 décembre 2026. Éditeur : Barracud'Apps.</p>
+<p>Havre est une application de survie et de préparation aux crises. <strong>Le développeur ne collecte aucune donnée</strong> : pas de compte, pas de serveur, pas d'analytique.</p>
+<h2>Données qui restent sur votre téléphone</h2>
+<p>Réserves, budget, listes, contacts d'urgence, journal d'incident, positions enregistrées, médias de consolation, clés et contacts du réseau maillé, réglages : tout est stocké localement dans l'espace privé de l'application et effacé à la désinstallation ou par « Tout effacer » dans les réglages. Aucune de ces données n'est envoyée au développeur.</p>
+<h2>Réseau talkie-walkie (Bluetooth)</h2>
+<p>Les messages passent directement d'un téléphone à un autre en Bluetooth Low Energy, sans Internet. Ils sont chiffrés de bout en bout (X25519, XChaCha20-Poly1305) entre contacts appairés. Un téléphone qui fait relais stocke temporairement (24 h au plus) des paquets chiffrés qu'il ne peut pas lire. La position n'est jointe à un message que si vous l'activez. Les appareils voisins peuvent savoir qu'un appareil Havre est à proximité.</p>
+<h2>SOS public</h2>
+<p>Si vous envoyez un SOS public (appui long puis décompte, confirmation explicite), son contenu (position, besoins, nombre de personnes et les champs que vous avez cochés, jamais les données médicales par défaut) est diffusé <strong>sans chiffrement</strong> aux appareils Havre proches par Bluetooth et relayé de proche en proche ; il est signé numériquement. Le nom Bluetooth de votre téléphone peut être temporairement remplacé par un court message « SOS… », visible par tout appareil proche qui cherche des appareils Bluetooth, puis restauré. Le développeur n'a aucun accès à ces données. Les SOS reçus sont gardés quelques heures sur votre téléphone ; un accusé anonyme (sans identité) est renvoyé à l'émetteur.</p>
+<h2>Permissions</h2>
+<p>Bluetooth (réseau maillé) ; position au premier plan (journal d'incident, lieux utiles, zone de carte, et scan Bluetooth avant Android 12) ; micro (mode survie vocal et messages vocaux, traitement sur l'appareil, rien n'est enregistré ni envoyé hors de vos messages) ; caméra (lecture du QR d'appairage) ; notifications (rappels de péremption, relais) ; service de premier plan « connectedDevice » (relais volontaire). Les appels passent par le numéroteur : Havre n'appelle jamais automatiquement.</p>
+<h2>Téléchargements facultatifs</h2>
+<p>Modèle vocal Vosk (alphacephei.com, environ 40 Mo, après votre accord) et fichier de carte depuis l'adresse que vous indiquez : ces serveurs voient votre adresse IP et, pour la carte, les coordonnées de la zone contenues dans l'adresse que vous avez choisie. Les liens vers des vidéos d'experts ouvrent YouTube, Instagram, TikTok ou votre navigateur : leurs politiques s'appliquent.</p>
+<h2>Publicités (Unity)</h2>
+<p>Havre est gratuit grâce aux publicités du SDK Unity Ads, affichées seulement après votre consentement et seulement en ligne, jamais en mode survie, consolation, numéros d'urgence, messagerie, premiers secours ni économie d'énergie. Unity peut collecter l'identifiant publicitaire, l'adresse IP, des informations sur l'appareil, les interactions avec les publicités et des diagnostics : <a href="https://unity.com/legal/privacy-policy">politique de confidentialité d'Unity</a>. Vous pouvez changer votre choix dans Réglages. Seul Unity collecte des données.</p>
+<h2>Enfants</h2>
+<p>Havre n'est pas destiné aux enfants de moins de 13 ans.</p>
+<h2>Santé et urgence</h2>
+<p>Havre ne remplace pas les secours : en cas d'urgence, appelez le 112. Aucun avis médical.</p>
+<h2>Contact</h2>
+<p>Barracud'Apps, <a href="https://github.com/barracudapps">github.com/barracudapps</a>.</p>
+<hr>
+<h1 id="en">Havre: privacy policy</h1>
+<p class="muted">Last updated: 3 December 2026. Publisher: Barracud'Apps.</p>
+<p>Havre is a survival and crisis-preparedness app. <strong>The developer collects no data</strong>: no account, no server, no analytics.</p>
+<h2>Data that stays on your phone</h2>
+<p>Stock, budget, lists, emergency contacts, incident log, saved positions, comfort media, mesh-network keys and contacts, settings: everything is stored locally in the app's private space and erased on uninstall or with "Erase everything" in settings. None of it is sent to the developer.</p>
+<h2>Walkie-talkie network (Bluetooth)</h2>
+<p>Messages travel directly from phone to phone over Bluetooth Low Energy, with no Internet. They are end-to-end encrypted (X25519, XChaCha20-Poly1305) between paired contacts. A relaying phone temporarily stores (24 h at most) encrypted packets it cannot read. Position is attached to a message only if you enable it. Nearby devices can tell that a Havre device is close.</p>
+<h2>Public SOS</h2>
+<p>If you send a public SOS (long press then countdown, explicit confirmation), its content (position, needs, number of people and the fields you ticked, never medical data by default) is broadcast <strong>unencrypted</strong> to nearby Havre devices over Bluetooth and relayed onward; it is digitally signed. Your phone's Bluetooth name may be temporarily replaced by a short "SOS…" message, visible to any nearby device scanning for Bluetooth devices, then restored. The developer has no access to this data. Received SOS are kept for a few hours on your phone; an anonymous acknowledgement (no identity) is sent back to the sender.</p>
+<h2>Permissions</h2>
+<p>Bluetooth (mesh network); foreground location (incident log, useful places, map area, and Bluetooth scanning before Android 12); microphone (voice survival mode and voice messages, processed on the device, nothing is recorded or sent beyond your own messages); camera (reading the pairing QR); notifications (expiry reminders, relay); "connectedDevice" foreground service (voluntary relay). Calls go through the dialler: Havre never dials automatically.</p>
+<h2>Optional downloads</h2>
+<p>The Vosk voice model (alphacephei.com, about 40 MB, after your consent) and a map file from the address you provide: those servers see your IP address and, for the map, the area coordinates contained in the address you chose. Links to expert videos open YouTube, Instagram, TikTok or your browser: their policies apply.</p>
+<h2>Advertising (Unity)</h2>
+<p>Havre is free thanks to Unity Ads SDK advertising, shown only after your consent and only online, never in survival, comfort, emergency numbers, messaging, first aid or power-saving modes. Unity may collect the advertising ID, IP address, device information, ad interactions and diagnostics: <a href="https://unity.com/legal/privacy-policy">Unity's privacy policy</a>. You can change your choice in Settings. Only Unity collects data.</p>
+<h2>Children</h2>
+<p>Havre is not intended for children under 13.</p>
+<h2>Health and emergencies</h2>
+<p>Havre does not replace emergency services: in an emergency call 112. No medical advice.</p>
+<h2>Contact</h2>
+<p>Barracud'Apps, <a href="https://github.com/barracudapps">github.com/barracudapps</a>.</p>
+</main>
+</body>
+</html>
