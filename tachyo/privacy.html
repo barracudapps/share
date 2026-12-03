@@ -33,7 +33,7 @@ em { color: var(--muted); }
 <ul>
 <li><strong>Aucune donnée n'est collectée, aucune donnée n'est envoyée à l'éditeur ou à un tiers.</strong> Pas de compte, pas de serveur, pas de publicité, pas d'achat intégré, pas de SDK tiers ni d'outil de mesure d'audience.</li>
 <li>L'image de la caméra est analysée <strong>sur l'appareil</strong> et n'est jamais transmise.</li>
-<li>L'application ne demande ni le micro, ni la position, ni les contacts, ni l'accès aux fichiers.</li>
+<li>L'application ne demande ni le micro, ni les contacts, ni l'accès aux fichiers. La position approximative n'est demandée que si vous activez l'option « Position pour le soleil et les ombres », et elle est traitée uniquement sur l'appareil.</li>
 </ul>
 
 <h2>Autorisations utilisées</h2>
@@ -41,6 +41,8 @@ em { color: var(--muted); }
 <tr><th>Autorisation</th><th>Pourquoi</th></tr>
 <tr><td>Caméra</td><td>Filmer la scène pour mesurer la vitesse et enregistrer des photos ou vidéos à votre demande. Aucun son n'est enregistré.</td></tr>
 <tr><td>Internet / état du réseau</td><td>Uniquement pour lire le flux vidéo d'une caméra du réseau local (caméra IP, action-cam, autre téléphone) dont vous saisissez l'adresse, ou la rechercher sur la passerelle du Wi-Fi. Rien n'est envoyé vers un serveur de l'éditeur.</td></tr>
+<tr><td>Position approximative (facultative)</td><td>Demandée seulement quand vous activez l'option. Avec l'heure et la date, elle sert à calculer la position du soleil (hauteur, direction) pour prévoir et écarter l'ombre des véhicules et signaler contre-jour ou nuit. Le calcul se fait sur l'appareil ; la position n'est ni envoyée ni enregistrée, sauf si vous cochez « Enregistrer la position approximative » avec un lieu sauvegardé (arrondie à 1 km, stockée sur l'appareil) ou « Position dans l'incrustation » (désactivé par défaut) pour l'écrire sur vos photos et vidéos.</td></tr>
+<tr><td>Capteurs de mouvement et d'orientation</td><td>Gyroscope, accéléromètre et boussole : aucune autorisation requise. Ils servent à mesurer l'inclinaison de la caméra, à afficher un niveau et à détecter que le téléphone bouge. Les valeurs ne sont ni stockées ni envoyées.</td></tr>
 <tr><td>Vibration</td><td>Retour tactile à chaque mesure (désactivable).</td></tr>
 </table>
 
@@ -78,7 +80,7 @@ données de votre pays (en Belgique : <a href="https://www.autoriteprotectiondon
 <ul>
 <li><strong>No data is collected and no data is sent to the publisher or to any third party.</strong> No account, no server, no ads, no in-app purchases, no third-party SDK or analytics.</li>
 <li>The camera image is analysed <strong>on the device</strong> and is never transmitted.</li>
-<li>The app does not request the microphone, location, contacts or file access.</li>
+<li>The app does not request the microphone, contacts or file access. The approximate location is requested only if you turn on the “Location for sun and shadows” option, and it is processed on the device only.</li>
 </ul>
 
 <h2>Permissions used</h2>
@@ -86,6 +88,8 @@ données de votre pays (en Belgique : <a href="https://www.autoriteprotectiondon
 <tr><th>Permission</th><th>Why</th></tr>
 <tr><td>Camera</td><td>To film the scene in order to measure speed and to save photos or videos at your request. No audio is recorded.</td></tr>
 <tr><td>Internet / network state</td><td>Only to read the video stream of a camera on your local network (IP camera, action cam, another phone) whose address you enter, or to look for it on the Wi-Fi gateway. Nothing is sent to any publisher server.</td></tr>
+<tr><td>Approximate location (optional)</td><td>Requested only when you turn the option on. Together with the time and date it is used to compute the sun's position (height, direction) in order to predict and discard vehicle shadows and to flag backlight or night. The computation happens on the device; the location is neither sent nor stored, unless you tick “Save the approximate position” with a saved place (rounded to 1 km, stored on the device) or “Position in the overlay” (off by default) to write it on your photos and videos.</td></tr>
+<tr><td>Motion and orientation sensors</td><td>Gyroscope, accelerometer and compass: no permission required. They are used to measure the camera tilt, show a level and detect that the phone is moving. Values are neither stored nor sent.</td></tr>
 <tr><td>Vibration</td><td>Haptic feedback at each measurement (can be turned off).</td></tr>
 </table>
 
