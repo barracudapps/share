@@ -17,14 +17,14 @@
   document.documentElement.lang = lang;
   $('title').textContent = s[0]; $('text').textContent = s[1]; $('open').textContent = s[2]; $('copy').textContent = s[3]; $('help').textContent = s[5]; $('get').textContent = s[7];
 
-  var m = location.hash.match(/add=(MK1[\w-]+)/);
+  var m = location.hash.match(/(add|duo)=(M[KDP]1[\w-]+)/);
   if (!m) {
     $('text').textContent = s[6];
     $('open').hidden = true; $('copy').hidden = true; $('help').hidden = true;
     return;
   }
-  var code = m[1];
-  $('open').href = 'mklink://add/' + code;
+  var code = m[2];
+  $('open').href = 'mklink://' + m[1] + '/' + code;
   $('copy').addEventListener('click', function () {
     var done = function () { $('copy').textContent = s[4]; setTimeout(function () { $('copy').textContent = s[3]; }, 2000); };
     if (navigator.clipboard) navigator.clipboard.writeText(code).then(done, fallback); else fallback();
