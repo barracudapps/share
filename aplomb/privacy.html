@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aplomb – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Aplomb (Barracud'Apps).">
+<style>
+:root { --bg: #F5F2EC; --text: #15191D; --muted: #4F5B65; --accent: #9A4000; --line: #CFC7B8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0F1317; --text: #F3F6F8; --muted: #A6B3BE; --accent: #FF8A2B; --line: #31404C; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+a { color: var(--accent); }
+table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; font-size: .9rem; }
+th, td { border: 1px solid var(--line); padding: .4rem .5rem; text-align: left; vertical-align: top; }
+hr { border: 0; border-top: 2px solid var(--line); margin: 3rem 0; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité d'Aplomb</h1>
+<p><em>En vigueur depuis le 3 décembre 2026.</em> <a href="#en">English version below</a>.</p>
+
+<p>Aplomb est une boîte à outils de bricolage (niveau à bulle, inclinomètre, règle, fil à plomb, sonomètre, lampe torche, convertisseur et calculateurs), éditée par <strong>Barracud'Apps</strong>
+(contact : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>). Ce document explique quelles données sont utilisées, par qui et comment exercer vos droits. Il s'applique à l'application Android distribuée
+sur Google Play (<code>be.barracudapps.aplomb</code>) et à son APK distribué sur GitHub.</p>
+
+<h2>En bref</h2>
+<ul>
+<li><strong>Aucun compte, aucune inscription.</strong> L'éditeur n'exploite aucun serveur pour cette application et ne collecte aucune donnée personnelle.</li>
+<li>Les mesures (inclinaison, niveau sonore, caméra) sont calculées sur votre appareil, <strong>jamais enregistrées ni envoyées</strong>. Les capteurs ne fonctionnent que dans l'outil ouvert, jamais en arrière-plan.</li>
+<li>L'application est gratuite grâce à la publicité <strong>Unity Ads</strong> (Unity Technologies), affichée sur l'écran d'accueil des outils et jamais pendant une mesure. C'est le SDK Unity, et non l'éditeur, qui collecte les données décrites ci-dessous, et seulement après votre choix.</li>
+<li>Vous choisissez des publicités personnalisées ou non personnalisées ; ce choix est modifiable à tout moment dans les réglages.</li>
+</ul>
+
+<h2>Données stockées sur votre appareil</h2>
+<p>Vos préférences (langue, thème, unité d'angle, dernières valeurs des calculateurs, choix publicitaire) et vos étalonnages (niveau, règle, sonomètre) sont enregistrés dans des fichiers locaux de l'application. Ils ne sont jamais envoyés à l'éditeur. Ils sont supprimés quand vous effacez les données de l'application ou la désinstallez.</p>
+
+<h2>Micro et caméra</h2>
+<p><strong>Micro :</strong> demandé uniquement quand vous ouvrez le sonomètre. Le son est analysé en mémoire pour calculer un niveau en décibels (indicatif, non calibré) ; il n'est ni enregistré, ni stocké, ni transmis. L'enregistrement s'arrête quand vous quittez le sonomètre. <strong>Caméra :</strong> demandée uniquement si vous activez l'option caméra du rapporteur ; l'aperçu reste à l'écran, aucune image n'est enregistrée ni transmise. La lampe torche n'exige aucune autorisation.</p>
+
+<h2>Publicité : données collectées par Unity Ads</h2>
+<p>Pour afficher, mesurer et sécuriser les publicités, le SDK Unity Ads intégré à l'application collecte et
+transmet à Unity (chiffré en transit, HTTPS) :</p>
+<table>
+<tr><th>Donnée</th><th>Finalités</th></tr>
+<tr><td>Identifiant publicitaire Android (AAID) et identifiants techniques Unity</td><td>Publicité, mesure d'audience publicitaire, lutte contre la fraude</td></tr>
+<tr><td>Adresse IP et position approximative qui en est déduite (pays, ville)</td><td>Publicité, lutte contre la fraude</td></tr>
+<tr><td>Interactions avec les publicités (affichages, clics)</td><td>Publicité, mesure</td></tr>
+<tr><td>Informations techniques sur l'appareil, diagnostics et journaux de plantage du SDK</td><td>Fonctionnement et performance du service publicitaire</td></tr>
+</table>
+<p>Si vous choisissez des publicités non personnalisées, l'application le transmet à Unity (paramètre de
+consentement) et seules des publicités non personnalisées sont affichées. Vous pouvez aussi réinitialiser ou
+supprimer votre identifiant publicitaire dans les réglages Android (Google, Annonces). Unity agit sous sa propre
+politique : <a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a>.</p>
+
+<h2>Autorisations Android</h2>
+<p>Aplomb demande uniquement : l'accès au réseau (publicités), le micro (à l'ouverture du sonomètre) et la caméra (si vous activez l'option caméra du rapporteur). Aucune position, aucun contact, aucun stockage, aucune notification.</p>
+
+<h2>Partage et conservation</h2>
+<p>L'éditeur ne vend, ne loue et ne partage aucune donnée : il n'en détient pas. Les données publicitaires sont
+conservées par Unity selon sa politique. Les données locales restent sur votre appareil tant que l'application
+est installée.</p>
+
+<h2>Vos droits</h2>
+<p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition et de
+retrait du consentement. Pour les données publicitaires, exercez-les auprès de Unity (lien ci-dessus) ou écrivez-nous
+à <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a> : nous transmettrons votre demande. Vous
+pouvez aussi saisir l'autorité de protection des données de votre pays (en Belgique : l'Autorité de protection des
+données, <a href="https://www.autoriteprotectiondonnees.be">autoriteprotectiondonnees.be</a>).</p>
+
+<h2>Enfants</h2>
+<p>L'application ne cible pas spécifiquement les enfants de moins de 13 ans et ne collecte pas sciemment de données les concernant.</p>
+
+<h2>Modifications</h2>
+<p>Toute modification de cette politique sera publiée sur cette page avec sa date d'entrée en vigueur.</p>
+
+<hr>
+
+<h1 id="en">Aplomb – Privacy policy</h1>
+<p><em>Effective 3 December 2026.</em></p>
+<p>Aplomb is a DIY toolbox (spirit level, inclinometer, ruler, plumb line, sound meter, flashlight, converter and calculators) published by <strong>Barracud'Apps</strong>
+(contact: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>). It applies to the Android app on
+Google Play (<code>be.barracudapps.aplomb</code>) and its APK published on GitHub.</p>
+<ul>
+<li><strong>No account, no sign-up.</strong> The publisher runs no server for this app and collects no personal data.</li>
+<li><strong>Measurements stay on your device:</strong> tilt, sound level and camera preview are computed locally and are never recorded or sent. Sensors only run inside the open tool, never in the background.</li>
+<li><strong>Microphone</strong> is requested only when you open the sound meter (audio is analysed in memory to compute a decibel level, indicative and not calibrated; nothing is stored or sent). <strong>Camera</strong> is requested only if you turn on the protractor's camera option (preview only). The flashlight needs no permission.</li>
+<li>Preferences and calibrations (language, theme, angle unit, last calculator values, ad choice, level/ruler/sound-meter calibration) are stored locally only and deleted when you clear the app data or uninstall it.</li>
+<li>The app is free thanks to <strong>Unity Ads</strong> (Unity Technologies), shown on the tools home screen and never during a measurement. The Unity SDK collects and transmits to Unity, encrypted in transit: the Android advertising ID and technical identifiers, the IP address and the approximate location derived from it, ad interactions, and technical device information and crash diagnostics, for advertising, measurement, fraud prevention and service performance. It starts only after your choice.</li>
+<li>You choose personalised or non-personalised ads and can change this at any time in the settings. If you choose non-personalised, only non-personalised ads are shown. You can reset or delete your advertising ID in Android settings (Google, Ads).</li>
+<li>Unity's policy: <a href="https://unity.com/legal/privacy-policy">https://unity.com/legal/privacy-policy</a>.</li>
+<li>The publisher does not sell or share any data. To exercise your GDPR rights (access, rectification, erasure, objection, withdrawal of consent), contact Unity or write to <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>; you may also contact your national data protection authority.</li>
+<li>The app is not specifically directed at children under 13 and does not knowingly collect their data.</li>
+</ul>
+</main>
+</body>
+</html>
