@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Havre – Foreground service demo</title>
+<meta name="description" content="Demonstration of the foreground service used by Havre, the survival and mutual-aid app with a Bluetooth mesh network (Barracud'Apps).">
+<style>
+:root { --bg: #F5F6F8; --text: #11151C; --muted: #485164; --accent: #B03A00; --line: #C3CAD6; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0E1116; --text: #F2F4F8; --muted: #AAB4C6; --accent: #FF7A3D; --line: #38425A; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; }
+a { color: var(--accent); }
+video { display: block; width: 100%; max-width: 22rem; max-height: 80vh; margin: 1.5rem auto; border: 1px solid var(--line); border-radius: .6rem; background: #000; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Havre: foreground service demo</h1>
+<p><em>Havre (be.barracudapps.havre) is a survival and mutual-aid app. Its Bluetooth Low Energy mesh network lets nearby Havre phones relay end-to-end encrypted messages and SOS alerts with no Internet or server.</em></p>
+<video controls preload="metadata" playsinline src="foreground-service-demo.mp4"></video>
+<p>The relay is off by default. The user opens Network, ticks "Open the app as a relay" and confirms a dialog that warns about the permanent notification and the battery use. Only then is the foreground service (type connectedDevice) started.</p>
+<p>The service keeps the Bluetooth LE advertising, scanning and GATT connections to nearby Havre devices alive while the screen is off or the app is in the background, so that the phone can continuously exchange and forward packets with these external devices. A persistent notification "Havre: relay open" with a Stop button is shown for as long as the service runs. The service stops when the user taps Stop (or turns the relay off in the app); it never runs otherwise.</p>
+<p>The video was recorded on two Android emulators linked by a virtual Bluetooth network. It shows: the relay being opened, a packet (an SOS) sent by the second device arriving over Bluetooth LE, the app in the background with its notification, the app showing the stored packets and encounters, then Stop from the notification, which ends the service and removes the notification.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</main>
+</body>
+</html>
