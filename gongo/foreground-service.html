@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gongo – Foreground service demo</title>
+<meta name="description" content="Demonstration of the foreground service used by Gongo, the interval workout timer (Barracud'Apps).">
+<style>
+:root { --bg: #F5F6F8; --text: #11151C; --muted: #485164; --accent: #B03A00; --line: #C3CAD6; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0E1116; --text: #F2F4F8; --muted: #AAB4C6; --accent: #FF7A3D; --line: #38425A; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; }
+a { color: var(--accent); }
+video { display: block; width: 100%; max-width: 22rem; max-height: 80vh; margin: 1.5rem auto; border: 1px solid var(--line); border-radius: .6rem; background: #000; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Gongo: foreground service demo</h1>
+<p><em>Gongo (be.barracudapps.gongo) is an interval timer for workouts (HIIT, Tabata, EMOM, circuit).</em></p>
+<video controls preload="metadata" playsinline src="foreground-service-demo.mp4"></video>
+<p>The user picks a workout and taps Start. The timer runs in a foreground service, started only by that tap, so that it keeps counting and plays its beeps, voice and vibration cues while the screen is off or the app is in the background.</p>
+<p>While the service runs, a persistent notification shows the current phase and time, with Pause/Resume and Stop buttons. The service stops when the user taps Stop or when the workout ends; it never runs otherwise.</p>
+<p>The video shows: choosing a workout, Start, Home button, the notification with Pause and Resume, the screen turned off and on again (the timer kept running), and Stop from the notification, which removes it.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</main>
+</body>
+</html>
