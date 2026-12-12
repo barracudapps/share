@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chorale – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Chorale (Barracud'Apps).">
+<!-- À publier dans barracudapps/share sous chorale/privacy.html → https://barracudapps.github.io/share/chorale/privacy.html -->
+<style>
+:root { --bg: #F5F2E9; --text: #1D2A22; --muted: #5F6B62; --accent: #2F5D4A; --line: #D9D2BF; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0F1713; --text: #E7ECE4; --muted: #A9B5AA; --accent: #7FBF9B; --line: #2C3B32; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+a { color: var(--accent); }
+table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; font-size: .9rem; }
+th, td { border: 1px solid var(--line); padding: .4rem .5rem; text-align: left; vertical-align: top; }
+hr { border: 0; border-top: 2px solid var(--line); margin: 3rem 0; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité de Chorale</h1>
+<p><em>En vigueur depuis le 12 décembre 2026.</em> <a href="#en">English version below</a>.</p>
+<p>Chorale est une application qui aide à faire jouer le son du téléphone sur plusieurs enceintes Bluetooth. Elle est éditée par
+<strong>Barracud'Apps</strong> (contact : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>) et concerne les applications Android
+<code>be.barracudapps.chorale</code> (Google Play) et <code>be.barracudapps.chorale.github</code> (version GitHub).</p>
+<h2>En bref</h2>
+<ul>
+<li><strong>Aucun compte, aucun serveur de l'éditeur.</strong> Barracud'Apps ne reçoit aucune donnée.</li>
+<li>Le <strong>son capté</strong> (mode Relais ou labo) est envoyé en direct, sur votre réseau Wi-Fi local, aux appareils que vous avez
+connectés vous-même. Il n'est <strong>ni enregistré ni envoyé sur Internet</strong>.</li>
+<li>Le <strong>micro</strong> ne sert qu'aux mesures « clap » que vous lancez ; l'enregistrement de quelques secondes est analysé sur
+l'appareil puis effacé.</li>
+<li>L'application est financée par la publicité <strong>Unity Ads</strong> (jamais pendant une diffusion) et, dans la version Google Play,
+par un achat facultatif qui retire les publicités.</li>
+</ul>
+<h2>Autorisations</h2>
+<table>
+<tr><th>Autorisation</th><th>Usage</th></tr>
+<tr><td>Micro (RECORD_AUDIO) et capture de l'écran (son seulement)</td><td>Capter le son des autres applications pour le Relais et le labo (fonction Android « capture de la lecture audio »), et mesures « clap ». L'image de l'écran n'est jamais utilisée.</td></tr>
+<tr><td>Appareils à proximité (BLUETOOTH_CONNECT)</td><td>Afficher le nom des enceintes Bluetooth déjà connectées. Aucune recherche ni appairage.</td></tr>
+<tr><td>Notifications</td><td>Notification permanente pendant une diffusion, avec un bouton « Arrêter ».</td></tr>
+<tr><td>Wi-Fi, réseau, maintien de l'éveil</td><td>Relais sur le réseau local (UDP), découverte des autres téléphones (mDNS), verrou Wi-Fi pendant la réception.</td></tr>
+</table>
+<h2>Données conservées sur l'appareil</h2>
+<p>Langue, choix publicitaire, état de l'achat, réglages du Relais (nom affiché, latence, délais, dernière adresse) et réponses du
+diagnostic. Elles ne quittent pas l'appareil (sauf le rapport de diagnostic que vous choisissez de partager vous-même). La désinstallation supprime tout.</p>
+<h2>Réseau local (Relais)</h2>
+<p>Le téléphone qui diffuse annonce son nom sur le réseau local et envoie le son aux téléphones qui le rejoignent ; ceux-ci envoient leur
+nom affiché et des messages d'horloge. Ces échanges ne sortent pas de votre réseau local et ne passent par aucun serveur.</p>
+<h2>Publicité (Unity Ads)</h2>
+<p>Le SDK Unity Ads n'est démarré qu'après votre choix au premier lancement (annonces personnalisées ou non personnalisées), modifiable à tout
+moment dans les Réglages. Il peut collecter et transmettre à Unity, chiffrés en transit : l'identifiant publicitaire de l'appareil,
+un identifiant Unity, des informations techniques (modèle, système, langue), une position approximative déduite de l'adresse IP, et les
+interactions avec les annonces. Avec le choix « non personnalisées », Unity n'utilise pas ces données pour personnaliser les annonces.
+Voir la <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de confidentialité de Unity</a>.</p>
+<table>
+<tr><th>Donnée</th><th>Destinataire</th><th>Finalité</th></tr>
+<tr><td>Identifiant publicitaire, ID Unity</td><td>Unity</td><td>Publicité, mesure, prévention de la fraude</td></tr>
+<tr><td>Interactions avec les annonces, diagnostics du SDK</td><td>Unity</td><td>Publicité, analyse</td></tr>
+<tr><td>Position approximative (adresse IP)</td><td>Unity</td><td>Publicité</td></tr>
+<tr><td>Achat « Retirer les publicités »</td><td>Google Play</td><td>Paiement et restauration de l'achat</td></tr>
+</table>
+<h2>Achats (version Google Play)</h2>
+<p>Le paiement est entièrement géré par Google Play ; l'application ne voit aucune information bancaire.</p>
+<h2>Contenus protégés</h2>
+<p>Chorale respecte les choix des autres applications : un contenu protégé ou une application qui refuse la capture n'est jamais capté.</p>
+<h2>Enfants</h2>
+<p>Chorale s'adresse à un public de 13 ans et plus et ne collecte sciemment aucune donnée d'enfant.</p>
+<h2>Vos droits</h2>
+<p>Barracud'Apps ne détient aucune donnée vous concernant. Pour les données traitées par Unity, utilisez les outils de Unity ou réinitialisez
+l'identifiant publicitaire dans les réglages d'Android. Pour toute question : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.</p>
+<hr id="en">
+<h1>Chorale privacy policy</h1>
+<p><em>Effective 12 December 2026.</em></p>
+<p>Chorale helps play your phone's sound on several Bluetooth speakers. It is published by <strong>Barracud'Apps</strong>
+(<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>), for the Android apps <code>be.barracudapps.chorale</code> (Google Play)
+and <code>be.barracudapps.chorale.github</code> (GitHub version).</p>
+<h2>In short</h2>
+<ul>
+<li><strong>No account, no publisher server.</strong> Barracud'Apps receives no data.</li>
+<li><strong>Captured sound</strong> (Relay or lab mode) is sent live, over your local Wi-Fi network, to devices you connected yourself. It is
+<strong>never recorded nor sent to the Internet</strong>.</li>
+<li>The <strong>microphone</strong> is only used for the "clap" measurements you start; the few-second recording is analysed on the device and then discarded.</li>
+<li>The app is funded by <strong>Unity Ads</strong> (never during streaming) and, in the Google Play version, by an optional purchase that removes ads.</li>
+</ul>
+<h2>Permissions</h2>
+<table>
+<tr><th>Permission</th><th>Use</th></tr>
+<tr><td>Microphone (RECORD_AUDIO) and screen capture (audio only)</td><td>Capture other apps' sound for the Relay and lab (Android "audio playback capture"), and "clap" measurements. The screen image is never used.</td></tr>
+<tr><td>Nearby devices (BLUETOOTH_CONNECT)</td><td>Show the names of Bluetooth speakers already connected. No scanning, no pairing.</td></tr>
+<tr><td>Notifications</td><td>Ongoing notification while streaming, with a "Stop" button.</td></tr>
+<tr><td>Wi-Fi, network, wake lock</td><td>Relay on the local network (UDP), discovery of other phones (mDNS), Wi-Fi lock while receiving.</td></tr>
+</table>
+<h2>Data kept on the device</h2>
+<p>Language, ad choice, purchase status, Relay settings (display name, latency, delays, last address) and diagnostic answers. They never
+leave the device (except a diagnostic report you choose to share yourself). Uninstalling the app deletes everything.</p>
+<h2>Local network (Relay)</h2>
+<p>The streaming phone announces its name on the local network and sends sound to the phones that join it; these send their display name
+and clock messages. These exchanges stay on your local network and go through no server.</p>
+<h2>Advertising (Unity Ads)</h2>
+<p>The Unity Ads SDK only starts after your choice on first launch (personalised or non-personalised ads), which you can change in Settings at
+any time. It may collect and send to Unity, encrypted in transit: the device advertising ID, a Unity ID, technical information (model, OS,
+language), an approximate location derived from the IP address and ad interactions. With "non-personalised ads", Unity does not use this
+data to personalise ads. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>.</p>
+<h2>Purchases (Google Play version)</h2>
+<p>Payment is handled entirely by Google Play; the app never sees any payment details.</p>
+<h2>Protected content</h2>
+<p>Chorale respects other apps' choices: protected content or an app that refuses capture is never captured.</p>
+<h2>Children</h2>
+<p>Chorale is intended for ages 13 and up and does not knowingly collect any data from children.</p>
+<h2>Your rights</h2>
+<p>Barracud'Apps holds no data about you. For data processed by Unity, use Unity's tools or reset the advertising ID in Android settings.
+Questions: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.</p>
+</main>
+</body>
+</html>
