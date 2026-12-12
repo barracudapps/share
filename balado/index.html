@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balado</title>
+<!-- Publié dans barracudapps/share sous balado/. Reçoit https://barracudapps.github.io/share/balado/#<jeton> et ouvre l'app
+     (balado://trip/<jeton>). Le jeton reste dans le fragment : il n'est jamais envoyé au serveur. -->
+<style>
+:root{--bg:#f6f3ea;--ink:#1d2a22;--green:#1e5b3a;--muted:#4a5a50}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1a14;--ink:#eef3ee;--green:#7cc796;--muted:#b3c2b8}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center}
+main{max-width:26rem;padding:1.5rem 16px}h1{color:var(--green);margin:.2em 0}
+a.b{display:inline-block;margin:.8rem 0;padding:.9rem 1.5rem;border-radius:14px;background:#1e5b3a;color:#fff;font-weight:800;text-decoration:none}
+small{color:var(--muted)}
+</style></head>
+<body><main>
+<div style="font-size:3rem">🎒</div>
+<h1>Balado</h1>
+<p id="m">Un voyage vous attend ! · Een uitstap wacht op je! · A trip is waiting! · Ein Ausflug wartet!</p>
+<a class="b" id="open" href="#">Ouvrir dans Balado · Open in Balado</a>
+<p><small>Si rien ne se passe, installez Balado puis rouvrez ce lien. · Installeer Balado en open deze link opnieuw. · Install Balado, then reopen this link. · Installieren Sie Balado und öffnen Sie den Link erneut.</small></p>
+<p><small><a href="privacy.html">Confidentialité · Privacy</a></small></p>
+</main>
+<script>
+var t = location.hash.replace(/^#/, '');
+if (/^[A-Za-z0-9_-]{4,12000}$/.test(t)) { var u = 'balado://trip/' + t; document.getElementById('open').href = u; location.replace(u); }
+else { document.getElementById('open').style.display = 'none'; document.getElementById('m').textContent = 'Balado'; }
+</script>
+</body></html>
