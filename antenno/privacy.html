@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antenno – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Antenno (Barracud'Apps).">
+<!-- À publier dans barracudapps/share sous antenno/privacy.html → https://barracudapps.github.io/share/antenno/privacy.html -->
+<style>
+:root { --bg: #F3F5F8; --text: #0D1726; --muted: #556275; --accent: #0A6E94; --line: #DDE3EA; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0B1320; --text: #E8EEF6; --muted: #9EB0C4; --accent: #4CC3EA; --line: #233247; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 2px solid var(--line); margin: 3rem 0; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité d'Antenno</h1>
+<p><em>En vigueur depuis le 13 décembre 2026.</em> <a href="#en">English version below</a>.</p>
+<p>Antenno analyse votre Wi-Fi (signal, canaux, réseaux voisins), liste les appareils de votre réseau local et propose des outils
+réseau (ping, traceroute, ports, DNS, Wake-on-LAN, sous-réseau, IP publique). Elle est éditée par <strong>Barracud'Apps</strong>
+(contact : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>) et concerne les applications Android
+<code>be.barracudapps.antenno</code> (Google Play, payante) et <code>be.barracudapps.antenno.github</code> (version GitHub gratuite).</p>
+<h2>En bref</h2>
+<ul>
+<li><strong>Aucun compte, aucun serveur de l'éditeur, aucune statistique d'usage.</strong> Rien de ce qu'Antenno trouve n'est envoyé à Barracud'Apps.</li>
+<li>Les résultats (appareils, noms que vous leur donnez, relevés par pièce, adresses Wake-on-LAN) restent dans le stockage privé de l'app sur votre téléphone.</li>
+<li>La version Google Play ne contient <strong>aucune publicité</strong> ni aucun SDK tiers.</li>
+<li>La version GitHub gratuite affiche de rares <strong>publicités Unity</strong>, après votre choix (personnalisées ou non). C'est le seul tiers qui reçoit des données.</li>
+</ul>
+<h2>Localisation</h2>
+<p>Android exige l'autorisation de localisation pour qu'une app puisse lire le nom (SSID) du Wi-Fi et la liste des réseaux voisins.
+Antenno l'utilise uniquement pour cela : <strong>elle ne lit jamais votre position</strong> (aucun GPS, aucune coordonnée) et ne la conserve pas.
+Sans cette autorisation, l'app fonctionne mais les noms des réseaux restent masqués.</p>
+<h2>Réseau local</h2>
+<p>Pour lister les appareils, Antenno envoie des requêtes sur <strong>votre réseau local uniquement</strong> (ping, connexions TCP sur des ports courants,
+mDNS/Bonjour, UPnP/SSDP, NetBIOS, résolution inverse auprès de votre box). Les noms, modèles et services ainsi découverts sont affichés et
+mémorisés sur votre téléphone seulement. Android ne permet pas de lire les adresses MAC des autres appareils ; Antenno ne le tente pas.
+N'analysez que des réseaux que vous êtes autorisé à examiner (le vôtre, celui de votre employeur avec son accord…).</p>
+<h2>Outils</h2>
+<p>Ping, traceroute, ports et requêtes DNS ne contactent que l'adresse ou le serveur que vous saisissez ou choisissez (votre box, Quad9,
+Cloudflare ou Google pour le DNS). L'outil « IP publique », seulement quand vous appuyez dessus, envoie une requête DNS
+<code>myip.opendns.com</code> au résolveur d'OpenDNS (Cisco), qui voit votre adresse IP publique comme n'importe quel site web.</p>
+<h2>Publicité (version GitHub seulement, Unity Ads)</h2>
+<p>Le SDK Unity Ads n'est présent que dans la version GitHub et n'est initialisé qu'après votre choix. Il peut traiter l'identifiant publicitaire
+de l'appareil, des informations techniques (modèle, système, réseau), la position approximative déduite de l'adresse IP et vos interactions avec
+les annonces, pour afficher des publicités, les mesurer et prévenir la fraude. Si vous refusez la publicité personnalisée, Unity ne l'utilise pas
+pour vous cibler. Vous pouvez changer d'avis dans Réglages › Choix publicitaire. Politique d'Unity :
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a>.
+Aucune publicité n'est affichée pendant une analyse, un test ou le sonar.</p>
+<h2>Achat</h2>
+<p>La version Google Play est payante ; le paiement est géré par Google Play. Antenno ne reçoit aucune donnée de paiement.</p>
+<h2>Enfants</h2>
+<p>L'application ne s'adresse pas spécifiquement aux enfants de moins de 13 ans.</p>
+<h2>Vos droits</h2>
+<p>Comme l'éditeur ne reçoit aucune donnée personnelle, il n'a rien à consulter, rectifier ou effacer. Réglages › « Oublier les appareils et
+les relevés » efface les données de l'app ; la désinstaller efface tout. Pour la publicité, adressez-vous à Unity (lien ci-dessus) ou
+réinitialisez l'identifiant publicitaire dans les réglages Android. Questions : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.</p>
+
+<hr id="en">
+<h1>Antenno privacy policy</h1>
+<p><em>Effective 13 December 2026.</em></p>
+<p>Antenno analyses your Wi-Fi (signal, channels, nearby networks), lists the devices on your local network and offers network tools
+(ping, traceroute, ports, DNS, Wake-on-LAN, subnet, public IP). It is published by <strong>Barracud'Apps</strong>
+(<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>) for the Android apps <code>be.barracudapps.antenno</code>
+(Google Play, paid) and <code>be.barracudapps.antenno.github</code> (free GitHub version).</p>
+<h2>In short</h2>
+<ul>
+<li><strong>No account, no publisher server, no usage analytics.</strong> Nothing Antenno finds is sent to Barracud'Apps.</li>
+<li>Results (devices, the names you give them, room reports, Wake-on-LAN addresses) stay in the app's private storage on your phone.</li>
+<li>The Google Play version contains <strong>no ads</strong> and no third-party SDK.</li>
+<li>The free GitHub version shows rare <strong>Unity ads</strong>, after your choice (personalised or not). Unity is the only third party that receives data.</li>
+</ul>
+<h2>Location</h2>
+<p>Android requires the location permission for an app to read the Wi-Fi name (SSID) and the list of nearby networks. Antenno uses it only
+for that: <strong>it never reads your position</strong> (no GPS, no coordinates) and does not store it. Without it, the app works but network names stay hidden.</p>
+<h2>Local network</h2>
+<p>To list devices, Antenno sends requests on <strong>your local network only</strong> (ping, TCP connections to common ports, mDNS/Bonjour,
+UPnP/SSDP, NetBIOS, reverse lookups at your router). Names, models and services found are shown and stored on your phone only. Android does
+not let apps read other devices' MAC addresses; Antenno does not try. Only scan networks you are allowed to examine.</p>
+<h2>Tools</h2>
+<p>Ping, traceroute, ports and DNS lookups only contact the address or server you type or choose (your router, Quad9, Cloudflare or Google
+for DNS). The “Public IP” tool, only when you tap it, sends a DNS query for <code>myip.opendns.com</code> to OpenDNS (Cisco), which sees your
+public IP address like any website does.</p>
+<h2>Advertising (GitHub version only, Unity Ads)</h2>
+<p>The Unity Ads SDK is only included in the GitHub version and starts only after your choice. It may process the device advertising ID,
+technical information, approximate location derived from the IP address and your interactions with ads, to show and measure ads and prevent
+fraud. You can change your choice in Settings › Ad choice. Unity's policy:
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a>.
+No ad is shown during a scan, a test or the sonar.</p>
+<h2>Purchase</h2>
+<p>The Google Play version is paid; payment is handled by Google Play. Antenno receives no payment data.</p>
+<h2>Children</h2>
+<p>The app is not specifically aimed at children under 13.</p>
+<h2>Your rights</h2>
+<p>As the publisher receives no personal data, there is nothing to access, correct or delete. Settings › “Forget devices and room reports”
+erases the app's data; uninstalling erases everything. Questions: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.</p>
+</main>
+</body>
+</html>
