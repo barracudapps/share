@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rayonno – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Rayonno (Barracud'Apps).">
+<!-- À publier dans barracudapps/share sous rayonno/privacy.html → https://barracudapps.github.io/share/rayonno/privacy.html -->
+<style>
+:root { --bg: #F3E9D6; --text: #2A1C13; --muted: #6B5544; --accent: #7A2E22; --line: #E0D0B4; }
+@media (prefers-color-scheme: dark) { :root { --bg: #15100C; --text: #F2E6D2; --muted: #C8B49A; --accent: #E7A660; --line: #3B2C20; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 2px solid var(--line); margin: 3rem 0; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité de Rayonno</h1>
+<p><em>En vigueur depuis le 14 décembre 2026.</em> <a href="#en">English version below</a>.</p>
+<p>Rayonno est une application de bibliothèque personnelle : catalogue de vos livres, étagères virtuelles, tris, prêts. Elle est
+éditée par <strong>Barracud'Apps</strong> (contact : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).</p>
+
+<h2>En bref</h2>
+<ul>
+<li>Pas de compte, pas de serveur de l'éditeur, pas de statistiques d'usage, pas de pistage.</li>
+<li>Votre bibliothèque (livres, notes, étiquettes, meubles, prêts) reste <strong>sur votre téléphone</strong>.</li>
+<li>Les photos (code-barres, étagère, couverture) sont analysées <strong>sur le téléphone</strong> et ne sont jamais envoyées.</li>
+<li>Pour trouver la fiche d'un livre, Rayonno envoie seulement un <strong>ISBN</strong> ou <strong>quelques mots de titre ou d'auteur</strong>
+à Open Library et au catalogue de la Bibliothèque nationale de France.</li>
+<li>La version Google Play n'affiche aucune publicité.</li>
+</ul>
+
+<h2>Caméra et photos</h2>
+<p>Rayonno demande l'autorisation d'utiliser la caméra uniquement quand vous scannez un code-barres ou photographiez une étagère ;
+vous pouvez refuser et choisir une photo dans votre galerie. La lecture des codes-barres et du texte des dos de livres est faite
+<strong>sur l'appareil</strong> par Google ML Kit, avec des modèles inclus dans l'application : aucune image n'est envoyée à Google,
+à Barracud'Apps ni à personne. La photo d'étagère est gardée dans le stockage temporaire de l'application jusqu'au scan suivant ;
+une couverture que vous choisissez est réduite et gardée avec vos données.</p>
+
+<h2>Recherche de fiches de livres</h2>
+<p>Quand vous scannez un code-barres, recherchez un titre ou lisez une étagère, Rayonno envoie une requête HTTPS à :</p>
+<ul>
+<li><strong>Open Library</strong> (Internet Archive) — openlibrary.org et covers.openlibrary.org : l'ISBN ou les mots de la recherche ;
+la couverture est téléchargée si elle existe ;</li>
+<li><strong>Bibliothèque nationale de France</strong>, catalogue général — catalogue.bnf.fr : l'ISBN ou les mots de la recherche.</li>
+</ul>
+<p>Ces requêtes ne contiennent ni identifiant, ni compte, ni adresse e-mail, ni donnée sur vous ; l'application s'identifie par un
+User-Agent générique (« Rayonno/1.0 »). Comme pour toute connexion Internet, ces services voient l'adresse IP de votre réseau ; leurs
+propres règles s'appliquent (<a href="https://archive.org/about/terms.php">Internet Archive</a>,
+<a href="https://www.bnf.fr/fr/mentions-legales">BnF</a>). Les réponses sont gardées sur le téléphone 90 jours pour ne pas
+redemander la même fiche ; vous pouvez les effacer dans les réglages. Google Books n'est pas utilisé.</p>
+
+<h2>Prêts et rappels</h2>
+<p>Le prénom d'un emprunteur et les dates d'un prêt restent sur le téléphone. Les rappels sont des notifications locales programmées
+par Android ; rien ne passe par un serveur.</p>
+
+<h2>Sauvegarde, CSV</h2>
+<p>Les fichiers de sauvegarde (JSON avec couvertures) et les exports CSV sont créés seulement quand vous le demandez, à l'endroit que
+vous choisissez. Rayonno ne les envoie nulle part.</p>
+
+<h2>Achats (version Google Play)</h2>
+<p>L'achat unique « Rayonno, sans limite » est traité par Google Play. Rayonno reçoit seulement la confirmation de l'achat (aucune
+donnée bancaire).</p>
+
+<h2>Publicité (version GitHub uniquement)</h2>
+<p>La version distribuée sur GitHub (identifiant <code>be.barracudapps.rayonno.github</code>) est gratuite et affiche de temps en temps
+une publicité plein écran de <strong>Unity Ads</strong>, jamais pendant un scan, un tri ou une animation. Au premier lancement, vous
+choisissez entre publicités personnalisées et non personnalisées (modifiable dans les réglages). Unity peut alors traiter
+l'identifiant publicitaire de l'appareil, des informations techniques et votre adresse IP selon sa
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de confidentialité</a>. La version Google Play ne
+contient pas le SDK Unity.</p>
+
+<h2>Enfants</h2>
+<p>Rayonno ne s'adresse pas aux enfants et ne collecte sciemment aucune donnée les concernant.</p>
+
+<h2>Vos droits</h2>
+<p>Comme aucune donnée personnelle n'est collectée par Barracud'Apps, il n'y a rien à consulter ou à effacer chez nous : supprimer un
+livre l'efface, désinstaller l'application efface tout. Pour toute question : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.
+Vous pouvez aussi saisir l'Autorité de protection des données (Belgique).</p>
+
+<hr>
+
+<h1 id="en">Rayonno privacy policy</h1>
+<p><em>Effective 14 December 2026.</em></p>
+<p>Rayonno is a personal library app: a catalogue of your books, virtual bookcases, sorts and loans. It is published by
+<strong>Barracud'Apps</strong> (contact: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).</p>
+<h2>In short</h2>
+<ul>
+<li>No account, no publisher server, no usage analytics, no tracking.</li>
+<li>Your library (books, notes, tags, bookcases, loans) stays <strong>on your phone</strong>.</li>
+<li>Photos (barcode, shelf, cover) are analysed <strong>on the phone</strong> and never sent.</li>
+<li>To find a book's details, Rayonno only sends an <strong>ISBN</strong> or <strong>a few title or author words</strong> to Open Library
+and the catalogue of the Bibliothèque nationale de France.</li>
+<li>The Google Play version shows no ads.</li>
+</ul>
+<h2>Camera and photos</h2>
+<p>Rayonno asks for the camera only when you scan a barcode or photograph a shelf; you may refuse and pick a photo from your gallery.
+Barcodes and spine text are read <strong>on the device</strong> by Google ML Kit with models bundled in the app: no image is sent to
+Google, to Barracud'Apps or to anyone. The shelf photo is kept in the app's temporary storage until the next scan; a cover you pick
+is resized and kept with your data.</p>
+<h2>Book details lookups</h2>
+<p>When you scan a barcode, search a title or read a shelf, Rayonno sends an HTTPS request to <strong>Open Library</strong> (Internet
+Archive; openlibrary.org, covers.openlibrary.org) and to the general catalogue of the <strong>Bibliothèque nationale de France</strong>
+(catalogue.bnf.fr), containing only the ISBN or the search words. No identifier, account, e-mail or personal data is sent; the app
+uses a generic User-Agent (“Rayonno/1.0”). As with any Internet connection, these services see your network's IP address; their own
+terms apply. Answers are cached on the phone for 90 days and can be cleared in the settings. Google Books is not used.</p>
+<h2>Loans and reminders</h2>
+<p>A borrower's first name and loan dates stay on the phone; reminders are local Android notifications.</p>
+<h2>Backups and CSV</h2>
+<p>Backup files (JSON with covers) and CSV exports are only created when you ask, where you choose. Rayonno never uploads them.</p>
+<h2>Purchases (Google Play version)</h2>
+<p>The one-time “Rayonno, unlimited” purchase is handled by Google Play; Rayonno only receives the purchase confirmation.</p>
+<h2>Ads (GitHub version only)</h2>
+<p>The GitHub version (<code>be.barracudapps.rayonno.github</code>) is free and occasionally shows a full-screen <strong>Unity Ads</strong>
+ad, never during a scan, a sort or an animation. On first launch you choose personalised or non-personalised ads (changeable in the
+settings). Unity may then process the device's advertising ID, technical information and your IP address under its
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">privacy policy</a>. The Google Play version does not contain the Unity SDK.</p>
+<h2>Children</h2>
+<p>Rayonno is not directed at children and does not knowingly collect data about them.</p>
+<h2>Your rights</h2>
+<p>Barracud'Apps collects no personal data, so there is nothing to access or erase on our side: deleting a book removes it, uninstalling
+removes everything. Questions: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. You may also contact the Belgian
+Data Protection Authority.</p>
+</main>
+</body>
+</html>
