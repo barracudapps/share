@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fureto – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Fureto (Barracud'Apps).">
+<!-- À publier dans barracudapps/share sous fureto/privacy.html → https://barracudapps.github.io/share/fureto/privacy.html -->
+<style>
+:root { --bg: #F6F1E3; --text: #1F2F6B; --muted: #57564F; --accent: #C4372C; --line: #1F2F6B; }
+@media (prefers-color-scheme: dark) { :root { --bg: #121212; --text: #F2EEE4; --muted: #BDB8AB; --accent: #8F9BFF; --line: #F2EEE4; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 2rem; line-height: 1.1; text-transform: uppercase; letter-spacing: -.01em; border-bottom: 4px solid var(--line); padding-bottom: .5rem; }
+h2 { font-size: 1.15rem; margin-top: 2rem; text-transform: uppercase; border-top: 3px solid var(--line); padding-top: .5rem; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 4px solid var(--line); margin: 3rem 0; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité de Fureto</h1>
+<p><em>En vigueur depuis le 14 décembre 2026.</em> <a href="#en">English version below</a>.</p>
+<p>Fureto est un « labo de poche » : sonar acoustique, détecteur de métal et d'aimants, baromètre, vibromètre, détecteur de
+scintillement des lampes, messages par ultrasons et inspecteur NFC, avec un carnet de mesures. Il est édité par
+<strong>Barracud'Apps</strong> (contact : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).</p>
+<h2>En bref</h2>
+<ul>
+<li><strong>Aucun compte, aucun serveur de l'éditeur, aucune statistique d'usage.</strong> Aucune mesure n'est envoyée à Barracud'Apps ni à personne.</li>
+<li><strong>Micro</strong> : ouvert seulement pendant une mesure du sonar (environ une seconde) ou pendant l'écoute d'un message par ultrasons, à votre demande. Le son est analysé en mémoire sur le téléphone puis oublié ; il n'est jamais enregistré dans un fichier ni transmis.</li>
+<li><strong>Caméra</strong> : ouverte environ une seconde pour mesurer le scintillement d'une lampe. Seule la luminosité moyenne de chaque ligne de l'image est calculée ; aucune photo n'est gardée ni transmise.</li>
+<li><strong>Capteurs</strong> (magnétomètre, baromètre, accéléromètre) : lus seulement pendant que la page de l'instrument est ouverte.</li>
+<li><strong>NFC</strong> : seules les étiquettes NDEF sont lues ou écrites, à votre demande. Les cartes bancaires, passeports, cartes d'identité et badges ne sont jamais interrogés.</li>
+<li><strong>Aucune localisation, aucun contact, aucun identifiant</strong> n'est demandé.</li>
+<li>La version Google Play ne contient <strong>aucune publicité</strong> ni aucun SDK de suivi. L'autorisation Internet de l'APK vient uniquement de la bibliothèque Google Play Billing (achat facultatif).</li>
+<li>La version GitHub gratuite peut afficher de rares <strong>publicités Unity</strong>, après votre choix (personnalisées ou non), jamais pendant une mesure. C'est le seul tiers qui reçoit des données.</li>
+</ul>
+<h2>Données sur votre téléphone</h2>
+<p>Les pages que vous gardez dans le carnet (valeurs mesurées, incertitudes, séries, notes), l'historique de pression pour la tendance
+météo (un point toutes les 5 minutes quand la page Baromètre est ouverte, 24 h au plus) et vos réglages sont enregistrés dans un fichier
+privé de l'app, avec une copie de la veille. Supprimer une page l'efface ; désinstaller l'app efface tout.</p>
+<h2>Export, sauvegarde et partage</h2>
+<p>L'export CSV et la sauvegarde JSON créent des fichiers à l'endroit que vous choisissez avec le sélecteur de fichiers d'Android.
+Le partage passe par le menu de partage d'Android, vers l'app que vous choisissez. Les messages par ultrasons sont émis par le
+haut-parleur et peuvent être captés par tout appareil proche équipé de Fureto : ils ne sont pas chiffrés.</p>
+<h2>Autorisations</h2>
+<ul>
+<li>Micro (<code>RECORD_AUDIO</code>) et caméra (<code>CAMERA</code>) : demandées au moment de la première mesure, refusables.</li>
+<li>NFC et cadence élevée des capteurs : autorisations « normales », sans dialogue, utilisées seulement sur leur page.</li>
+</ul>
+<h2>Achats</h2>
+<p>L'achat facultatif « Premium » est traité par Google Play. Fureto reçoit seulement la liste des produits possédés, gardée sur le téléphone.</p>
+<h2>Publicité (version GitHub seulement)</h2>
+<p>Au premier lancement de la version GitHub, vous choisissez entre publicités personnalisées et non personnalisées (modifiable dans les
+réglages). Unity Ads peut alors traiter l'identifiant publicitaire, des informations sur l'appareil, les interactions avec les annonces
+et une position approximative déduite de l'adresse IP, selon <a href="https://unity.com/legal/privacy-policy">sa politique de confidentialité</a>.
+Aucune publicité n'est montrée pendant qu'un capteur, le micro, la caméra ou le NFC est actif.</p>
+<h2>Enfants</h2>
+<p>Fureto s'adresse aux personnes de 13 ans et plus. Il ne collecte aucune donnée.</p>
+<h2>Vos droits</h2>
+<p>Aucune donnée personnelle n'étant collectée par Barracud'Apps, il n'y a rien à consulter ni à effacer chez nous. Pour toute question :
+<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.</p>
+<hr>
+<h1 id="en">Fureto privacy policy</h1>
+<p><em>Effective 14 December 2026.</em></p>
+<p>Fureto is a "pocket lab" (acoustic sonar, metal and magnet finder, barometer, vibration meter, lamp flicker meter, ultrasound
+messages, NFC inspector, measurement notebook) published by <strong>Barracud'Apps</strong>
+(<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).</p>
+<h2>In short</h2>
+<ul>
+<li><strong>No account, no publisher server, no usage analytics.</strong> No measurement is sent to Barracud'Apps or anyone.</li>
+<li><strong>Microphone</strong>: open only during a sonar measurement (about one second) or while listening for an ultrasound message, at your request. Sound is analysed in memory on the phone and forgotten; it is never saved to a file or transmitted.</li>
+<li><strong>Camera</strong>: open for about one second to measure lamp flicker. Only the average brightness of each image line is computed; no photo is kept or transmitted.</li>
+<li><strong>Sensors</strong> (magnetometer, barometer, accelerometer): read only while the instrument's page is open.</li>
+<li><strong>NFC</strong>: only NDEF tags are read or written, at your request. Bank cards, passports, ID cards and badges are never queried.</li>
+<li><strong>No location, contacts or identifiers</strong> are requested.</li>
+<li>The Google Play version contains <strong>no ads</strong> and no tracking SDK. Its Internet permission comes only from the Google Play Billing library (optional purchase).</li>
+<li>The free GitHub version may show rare <strong>Unity ads</strong>, after your choice (personalised or not), never during a measurement. Unity is the only third party that receives data.</li>
+</ul>
+<h2>Data on your phone</h2>
+<p>Notebook pages you keep (values, uncertainties, series, notes), the pressure history used for the weather trend (one point every 5 minutes
+while the Barometer page is open, 24 h at most) and your settings are stored in the app's private file, with a copy from the day before.
+Deleting a page erases it; uninstalling erases everything.</p>
+<h2>Export, backup and sharing</h2>
+<p>CSV export and JSON backup create files where you choose with Android's file picker. Sharing uses Android's share menu. Ultrasound
+messages are played through the speaker and can be received by any nearby device running Fureto: they are not encrypted.</p>
+<h2>Purchases</h2>
+<p>The optional "Premium" purchase is processed by Google Play; Fureto only receives the list of owned products, kept on the phone.</p>
+<h2>Advertising (GitHub version only)</h2>
+<p>On first launch of the GitHub version you choose personalised or non-personalised ads (changeable in settings). Unity Ads may then process
+the advertising ID, device information, ad interactions and an approximate location derived from the IP address, under
+<a href="https://unity.com/legal/privacy-policy">its privacy policy</a>. No ad is shown while a sensor, the microphone, the camera or NFC is active.</p>
+<h2>Children</h2>
+<p>Fureto is intended for people aged 13 and over. It collects no data.</p>
+<h2>Your rights</h2>
+<p>Barracud'Apps collects no personal data, so there is nothing to access or delete on our side. Questions:
+<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.</p>
+</main>
+</body>
+</html>
