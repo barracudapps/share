@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Butino – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Butino (Barracud'Apps).">
+<!-- À publier dans barracudapps/share sous butino/privacy.html → https://barracudapps.github.io/share/butino/privacy.html -->
+<style>
+:root { --bg: #FBF7EE; --text: #1F2A24; --muted: #56625B; --accent: #17614F; --line: #E6E0D2; }
+@media (prefers-color-scheme: dark) { :root { --bg: #111613; --text: #EEF2EC; --muted: #AAB7AE; --accent: #7FD1B9; --line: #2E3832; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 2px solid var(--line); margin: 3rem 0; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité de Butino</h1>
+<p><em>En vigueur depuis le 14 décembre 2026.</em> <a href="#en">English version below</a>.</p>
+<p>Butino est une application de liste de courses et de comparaison de magasins éditée par Barracud'Apps (développeur indépendant, Belgique). Contact : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.</p>
+
+<h2>En bref</h2>
+<ul>
+<li>Pas de compte, pas de serveur Barracud'Apps, pas de statistiques d'usage, pas de publicité dans la version Google Play.</li>
+<li>Vos listes, prix, tickets et réglages restent <strong>sur votre téléphone</strong> (et dans les sauvegardes que vous exportez vous-même).</li>
+<li>L'app contacte seulement des services de <strong>données ouvertes</strong>, et vous pouvez les désactiver.</li>
+</ul>
+
+<h2>Localisation</h2>
+<p>Votre position n'est lue <strong>qu'une fois, quand vous touchez « Utiliser ma position »</strong> (ou « Ajouter un magasin » à votre position), jamais en arrière-plan. Elle sert de point de départ pour calculer les distances, sur le téléphone. Vous pouvez à la place choisir votre commune dans une liste, sans autorisation. Pour demander les prix communautaires et le prix des carburants en France, l'app envoie une position <strong>arrondie à environ 100 m</strong> de votre point de départ à Open Prices et à data.economie.gouv.fr ; rien d'autre ne vous identifie dans ces requêtes.</p>
+
+<h2>Appareil photo, tickets et étiquettes</h2>
+<p>Butino n'a <strong>pas d'autorisation caméra</strong> : la photo est prise par l'appareil photo du système, ou vous choisissez une image ou un PDF (par exemple un ticket numérique reçu par e-mail). Le texte est lu <strong>sur le téléphone</strong> (ML Kit de Google, modèle intégré à l'app, aucune image envoyée à Google ni à nous). La photo d'un ticket est supprimée après lecture ; seules les lignes que vous gardez sont enregistrées. Le code-barres est lu par le lecteur de Google Play services, sur le téléphone.</p>
+
+<h2>Données ouvertes contactées</h2>
+<ul>
+<li><strong>Open Prices</strong> (prices.openfoodfacts.org) : prix communautaires autour de votre point de départ et pour les codes-barres de votre liste.</li>
+<li><strong>Open Food Facts</strong> (world.openfoodfacts.org) : nom et caractéristiques d'un produit dont vous scannez le code-barres.</li>
+<li><strong>Prix des carburants</strong> : data.economie.gouv.fr (France), Statbel/beSTAT (Belgique), CBS (Pays-Bas).</li>
+</ul>
+<p>Ces services reçoivent, comme tout site web, l'adresse IP de la requête ; Butino n'y envoie ni identifiant, ni liste, ni historique. Réglages › Données ouvertes › désactiver « Utiliser les prix de la communauté » rend l'app entièrement hors ligne (hors achat Google Play). Liste des hôtes autorisés figée dans le code (HTTPS uniquement).</p>
+
+<h2>Contribution à Open Prices (facultative, désactivée par défaut)</h2>
+<p>Si vous l'activez et vous connectez avec votre compte Open Food Facts, vous pouvez publier un prix d'étiquette : la photo de l'<strong>étiquette</strong> (jamais d'un ticket), le code-barres, le prix, la date et le magasin OpenStreetMap sont envoyés à prices.openfoodfacts.org et publiés sous licence ouverte (ODbL ; photo CC BY-SA), liés à votre identifiant Open Food Facts. Votre mot de passe est envoyé uniquement à Open Food Facts, en HTTPS, et n'est jamais conservé ; le jeton de session reste sur le téléphone, n'est pas inclus dans les sauvegardes et s'efface avec « Se déconnecter ». Les règles d'Open Food Facts s'appliquent à ces publications.</p>
+
+<h2>Foyer</h2>
+<p>Le partage de liste passe par un lien que <strong>vous</strong> envoyez (messagerie de votre choix). Il contient la liste et, si vous le cochez, vos prix récents, signés avec une clé propre à votre foyer (pas chiffrés). Aucun serveur ne les reçoit.</p>
+
+<h2>Achats et publicité</h2>
+<p>Version Google Play : achat unique traité par Google Play (nous ne voyons ni votre nom ni vos moyens de paiement) ; aucune publicité. Version gratuite distribuée sur GitHub : après votre choix explicite, de rares publicités Unity Ads peuvent s'afficher (Unity traite alors un identifiant publicitaire, des informations sur l'appareil et l'adresse IP, voir <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">la politique de Unity</a>) ; jamais pendant les courses ou un scan.</p>
+
+<h2>Notifications</h2>
+<p>Alertes locales de baisse de prix pour les articles que vous suivez, calculées sur le téléphone.</p>
+
+<h2>Conservation et suppression</h2>
+<p>Tout est supprimé en désinstallant l'app. Vous pouvez effacer un prix, un ticket ou un article à tout moment, et exporter vos données (sauvegarde JSON, CSV).</p>
+
+<h2>Enfants</h2>
+<p>Butino s'adresse aux adultes et ne collecte aucune donnée.</p>
+
+<h2>Attributions</h2>
+<p>Magasins et horaires © contributeurs OpenStreetMap (ODbL). Prix Open Prices et produits Open Food Facts (ODbL). Prix des carburants : data.economie.gouv.fr (Licence Ouverte 2.0), SPF Économie / Statbel (CC BY 4.0), CBS (CC BY 4.0).</p>
+
+<hr id="en">
+<h1>Butino privacy policy</h1>
+<p><em>Effective 14 December 2026.</em></p>
+<p>Butino is a shopping list and store comparison app by Barracud'Apps (independent developer, Belgium). Contact: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.</p>
+<h2>In short</h2>
+<ul><li>No account, no Barracud'Apps server, no analytics, no ads in the Google Play version.</li><li>Your lists, prices, receipts and settings stay <strong>on your phone</strong> (and in backups you export yourself).</li><li>The app only contacts <strong>open-data</strong> services, which you can turn off.</li></ul>
+<h2>Location</h2>
+<p>Your location is read <strong>once, when you tap “Use my location”</strong> (or “Add a store” at your position), never in the background, to compute distances on the phone. You can choose your town from a list instead, without permission. To fetch community prices and French fuel prices, the app sends a starting point <strong>rounded to about 100 m</strong> to Open Prices and data.economie.gouv.fr; nothing else identifies you.</p>
+<h2>Camera, receipts and labels</h2>
+<p>Butino has <strong>no camera permission</strong>: photos are taken by the system camera, or you pick an image or PDF (e.g. an e-receipt you received). Text is read <strong>on the phone</strong> (Google ML Kit, bundled model; no image is sent to Google or to us). Receipt photos are deleted after reading; only the lines you keep are saved. Barcodes are read on the phone by the Google Play services scanner.</p>
+<h2>Open data contacted</h2>
+<p>Open Prices (community prices near your starting point and for barcodes on your list), Open Food Facts (product details for a scanned barcode), fuel prices from data.economie.gouv.fr (France), Statbel/beSTAT (Belgium), CBS (Netherlands). These services see the request's IP address like any website; Butino sends no identifier, list or history. Turning off community prices makes the app fully offline (except Google Play purchases). Allowed hosts are fixed in the code (HTTPS only).</p>
+<h2>Contributing to Open Prices (optional, off by default)</h2>
+<p>If you enable it and sign in with your Open Food Facts account, you can publish a shelf-label price: the <strong>label</strong> photo (never a receipt), barcode, price, date and OpenStreetMap store are sent to prices.openfoodfacts.org and published under an open licence (ODbL; photo CC BY-SA), linked to your Open Food Facts username. Your password goes only to Open Food Facts over HTTPS and is never stored; the session token stays on the phone, is excluded from backups and is erased when you disconnect.</p>
+<h2>Household</h2>
+<p>Lists are shared through a link that <strong>you</strong> send. It carries the list and, if you choose, your recent prices, signed with your household key (not encrypted). No server receives them.</p>
+<h2>Purchases and ads</h2>
+<p>Google Play version: one-time purchase processed by Google Play; no ads. Free GitHub version: after your explicit choice, rare Unity Ads may be shown (Unity processes an advertising ID, device information and IP address; see <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's policy</a>), never while shopping or scanning.</p>
+<h2>Notifications, retention, children</h2>
+<p>Local price-drop alerts computed on the phone. Uninstalling deletes everything; you can delete any item and export your data (JSON, CSV). Butino is meant for adults and collects no data.</p>
+<h2>Attributions</h2>
+<p>Stores and opening hours © OpenStreetMap contributors (ODbL). Open Prices and Open Food Facts data (ODbL). Fuel prices: data.economie.gouv.fr (Licence Ouverte 2.0), FPS Economy / Statbel (CC BY 4.0), CBS (CC BY 4.0).</p>
+</main>
+</body>
+</html>
