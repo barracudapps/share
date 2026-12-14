@@ -30,8 +30,7 @@ em { color: var(--muted); }
 <li><strong>Aucun compte, aucun serveur de l'éditeur, aucune statistique d'usage.</strong> Rien de ce que vous faites dans l'app n'est envoyé à Barracud'Apps.</li>
 <li><strong>Micro</strong> : utilisé uniquement par l'accordeur, quand vous appuyez sur « Écouter ». Le son est analysé en mémoire sur votre téléphone pour en trouver la hauteur, puis oublié aussitôt. Il n'est <strong>jamais enregistré</strong>, jamais écrit sur le stockage, jamais transmis. Le micro est coupé dès que vous quittez l'accordeur ou que l'app passe en arrière-plan.</li>
 <li>Vos morceaux, listes de concert, accordages personnels, journal de pratique et réglages restent dans le stockage privé de l'app.</li>
-<li>La version Google Play ne contient <strong>aucune publicité</strong> ni aucun SDK de suivi. Elle ne contacte aucun serveur : l'autorisation Internet de l'APK vient uniquement de la bibliothèque Google Play Billing (achat facultatif).</li>
-<li>La version GitHub gratuite peut afficher de rares <strong>publicités Unity</strong>, après votre choix (personnalisées ou non). C'est le seul tiers qui reçoit des données.</li>
+<li>Pendulo est gratuite et <strong>contient des publicités</strong> (Unity Ads), affichées seulement après votre choix. Unity est le seul tiers qui reçoit des données ; voir « Publicité » ci-dessous.</li>
 </ul>
 <h2>Données sur votre téléphone</h2>
 <p>Les réglages du métronome et de l'accordeur, les morceaux, les listes, les accordages personnels et le temps de pratique par jour sont
@@ -41,19 +40,28 @@ désinstaller l'app efface tout.</p>
 <p>La sauvegarde est un fichier JSON que vous enregistrez vous-même, à l'endroit choisi dans le sélecteur de fichiers d'Android ; la
 restauration lit le fichier que vous choisissez. Le rappel de pratique (facultatif) est une notification locale planifiée sur le
 téléphone. La vibration sur le temps utilise le vibreur du téléphone. Aucune de ces fonctions n'utilise Internet.</p>
-<h2>Achats (version Google Play)</h2>
-<p>L'achat unique « Premium » est traité par Google Play. Pendulo ne reçoit que la confirmation des produits possédés ; aucune donnée
-de paiement ne lui parvient. Voir la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>.</p>
-<h2>Publicité (version GitHub seulement)</h2>
-<p>La version distribuée sur GitHub est gratuite et affiche au plus une publicité plein écran de temps en temps (jamais pendant que le
-métronome joue ou que l'accordeur écoute), fournie par Unity Ads. Au premier lancement, vous choisissez entre publicités personnalisées
-et non personnalisées ; ce choix se modifie dans les réglages. Unity peut alors traiter l'identifiant publicitaire de l'appareil, des
-informations techniques et les interactions avec les annonces : voir la
-<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de confidentialité de Unity</a>.</p>
+<h2>Publicité (Unity Ads)</h2>
+<p>Pendulo est gratuite et financée par une publicité plein écran occasionnelle, fournie par <strong>Unity Ads</strong> (Unity Technologies). Elle
+n'apparaît qu'en changeant de mode ou en revenant en arrière, au plus une fois toutes les quelques séances, jamais pendant les deux premiers jours,
+et jamais pendant que l'accordeur écoute ou que le métronome joue. Les versions Google Play et GitHub se comportent de la même façon.</p>
+<p><strong>Consentement.</strong> Au premier lancement, vous choisissez entre publicités personnalisées et non personnalisées. Tant que vous n'avez pas
+choisi, le SDK Unity n'est pas initialisé et aucune publicité n'est affichée. Vous pouvez changer ce choix à tout moment : Réglages, « Changer mon choix ».
+Votre choix est transmis à Unity.</p>
+<p><strong>Données traitées par Unity.</strong> Selon la documentation officielle d'Unity pour la déclaration « Sécurité des données » de Google Play, le SDK
+Unity Ads collecte et partage : une <strong>position approximative</strong> (déduite notamment de l'adresse IP), des <strong>identifiants d'appareil ou autres, dont l'identifiant
+publicitaire</strong>, des identifiants personnels, des informations d'<strong>historique d'achat</strong>, les <strong>pages vues et appuis dans l'annonce elle-même</strong>
+(pas pendant l'usage de Pendulo), des <strong>durées d'utilisation de l'app</strong> (pour mesurer la rétention et servir des annonces plus pertinentes) et des
+<strong>diagnostics techniques</strong>. Unity indique que ces données sont chiffrées en transit, qu'il ne collecte ni position précise, ni nom, ni e-mail, ni
+enregistrement sonore, ni contacts, ni journaux de plantage, et qu'il propose un moyen de demander la suppression des données. C'est Unity qui décide
+de ces traitements : lisez la <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de confidentialité de Unity</a>
+(droits d'accès, de suppression et d'opposition auprès d'Unity). Barracud'Apps ne reçoit pas ces données.</p>
+<p>Le <strong>micro</strong> de l'accordeur n'est jamais lié à la publicité : le son n'est ni enregistré ni transmis, à Unity pas plus qu'à quiconque.
+Vous pouvez aussi limiter ou réinitialiser l'identifiant publicitaire dans les réglages d'Android (Google &gt; Annonces).</p>
+<p>L'autorisation Internet de l'APK vient du SDK Unity : Pendulo n'utilise Internet que pour les annonces.</p>
 <h2>Enfants</h2>
-<p>Pendulo ne s'adresse pas spécifiquement aux enfants et ne collecte aucune donnée personnelle.</p>
+<p>Pendulo ne s'adresse pas aux enfants (public visé : 13 ans et plus). Pendulo ne collecte lui-même aucune donnée personnelle ; seul le SDK publicitaire en traite (voir ci-dessus).</p>
 <h2>Vos droits</h2>
-<p>Barracud'Apps ne détient aucune donnée vous concernant : il n'y a rien à consulter, rectifier ou supprimer chez nous. Pour toute
+<p>Barracud'Apps ne détient aucune donnée vous concernant : il n'y a rien à consulter, rectifier ou supprimer chez nous (pour les données traitées par Unity, adressez-vous à Unity). Pour toute
 question : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. Vous pouvez aussi saisir l'autorité de protection
 des données de votre pays (en Belgique : l'Autorité de protection des données).</p>
 <h2>Modifications</h2>
@@ -70,8 +78,7 @@ des données de votre pays (en Belgique : l'Autorité de protection des données
 <li><strong>No account, no publisher server, no usage analytics.</strong> Nothing you do in the app is sent to Barracud'Apps.</li>
 <li><strong>Microphone</strong>: used only by the tuner, when you press “Listen”. Sound is analysed in memory on your phone to find its pitch, then discarded. It is <strong>never recorded</strong>, never written to storage and never transmitted. The microphone is released as soon as you leave the tuner or the app goes to the background.</li>
 <li>Your songs, set lists, custom tunings, practice log and settings stay in the app's private storage.</li>
-<li>The Google Play version contains <strong>no ads</strong> and no tracking SDK. It contacts no server: the Internet permission in the APK comes only from the Google Play Billing library (optional purchase).</li>
-<li>The free GitHub version may show rare <strong>Unity ads</strong>, after your choice (personalised or not). Unity is the only third party that receives data.</li>
+<li>Pendulo is free and <strong>contains ads</strong> (Unity Ads), shown only after your choice. Unity is the only third party that receives data; see “Advertising” below.</li>
 </ul>
 <h2>Data on your phone</h2>
 <p>Metronome and tuner settings, songs, set lists, custom tunings and daily practice time are stored in a private app file, with a copy
@@ -80,18 +87,26 @@ from the previous day in case of mistakes. Deleting a song or list erases it; un
 <p>A backup is a JSON file you save yourself, wherever you choose in Android's file picker; restoring reads the file you pick. The
 optional practice reminder is a local notification scheduled on the phone. Vibrate-on-beat uses the phone's vibrator. None of these use
 the Internet.</p>
-<h2>Purchases (Google Play version)</h2>
-<p>The one-time “Premium” purchase is handled by Google Play. Pendulo only receives confirmation of owned products; no payment data
-reaches it. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
-<h2>Advertising (GitHub version only)</h2>
-<p>The GitHub version is free and shows at most an occasional full-screen ad (never while the metronome plays or the tuner listens),
-served by Unity Ads. On first launch you choose personalised or non-personalised ads; you can change this in Settings. Unity may then
-process the device advertising ID, technical information and ad interactions: see
-<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a>.</p>
+<h2>Advertising (Unity Ads)</h2>
+<p>Pendulo is free and funded by an occasional full-screen ad served by <strong>Unity Ads</strong> (Unity Technologies). It only appears when you switch
+mode or go back, at most once every few sessions, never during the first two days, and never while the tuner listens or the metronome plays. The Google
+Play and GitHub versions behave the same way.</p>
+<p><strong>Consent.</strong> On first launch you choose personalised or non-personalised ads. Until you choose, the Unity SDK is not initialised and no ad is
+shown. You can change this at any time: Settings, “Change my choice”. Your choice is passed to Unity.</p>
+<p><strong>Data processed by Unity.</strong> According to Unity's official documentation for the Google Play Data safety form, the Unity Ads SDK collects and shares:
+<strong>approximate location</strong> (derived in particular from the IP address), <strong>device or other identifiers, including the advertising ID</strong>, personal
+identifiers, <strong>purchase history</strong> information, <strong>page views and taps within the ad itself</strong> (not while you use Pendulo), <strong>app usage times</strong>
+(to measure retention and serve more relevant ads) and <strong>technical diagnostics</strong>. Unity states that this data is encrypted in transit, that it does not
+collect precise location, name, email, sound recordings, contacts or crash logs, and that it provides a way to request deletion. Unity decides on this
+processing: please read <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a> (access, deletion and objection
+rights are exercised with Unity). Barracud'Apps does not receive this data.</p>
+<p>The tuner's <strong>microphone</strong> is never linked to advertising: sound is neither recorded nor transmitted, to Unity or anyone else. You can also limit or
+reset the advertising ID in Android settings (Google &gt; Ads).</p>
+<p>The APK's Internet permission comes from the Unity SDK: Pendulo uses the Internet only for ads.</p>
 <h2>Children</h2>
-<p>Pendulo is not specifically directed at children and collects no personal data.</p>
+<p>Pendulo is not directed at children (target audience: 13 and over). Pendulo itself collects no personal data; only the advertising SDK processes some (see above).</p>
 <h2>Your rights</h2>
-<p>Barracud'Apps holds no data about you, so there is nothing to access, correct or delete on our side. Questions:
+<p>Barracud'Apps holds no data about you, so there is nothing to access, correct or delete on our side (for data processed by Unity, contact Unity). Questions:
 <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. You may also contact your national data protection authority.</p>
 <h2>Changes</h2>
 <p>Any change to this policy will be published on this page with its effective date.</p>
