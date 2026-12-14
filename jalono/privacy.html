@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jalono – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Jalono (Barracud'Apps).">
+<!-- À publier dans barracudapps/share sous jalono/privacy.html → https://barracudapps.github.io/share/jalono/privacy.html -->
+<style>
+:root { --bg: #F3E9D2; --text: #14283C; --muted: #3B5069; --accent: #B8321D; --line: #14283C; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0F1F30; --text: #F3E9D2; --muted: #B9C4CF; --accent: #EE5B42; --line: #F3E9D2; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 2px solid var(--line); padding-bottom: .3rem; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 4px double var(--line); margin: 3rem 0; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité de Jalono</h1>
+<p><em>En vigueur depuis le 14 décembre 2026.</em> <a href="#en">English version below</a>.</p>
+<p>Jalono est un jeu de piste à pied dans les villes, fondé sur les monuments. Elle est éditée par <strong>Barracud'Apps</strong> (contact :
+<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).</p>
+<h2>En bref</h2>
+<ul>
+<li><strong>Aucun compte, aucun serveur de l'éditeur, aucune statistique d'usage.</strong> Rien de ce que vous faites dans l'app n'est envoyé à Barracud'Apps.</li>
+<li><strong>Position</strong> : demandée seulement quand vous lancez un parcours ou « autour de moi ». Elle est lue tant que l'app est au premier plan, <strong>traitée sur votre téléphone</strong> (distance à l'étape, validation) et <strong>jamais envoyée</strong> ni enregistrée. Le suivi s'arrête quand l'app passe en arrière-plan. Vous pouvez refuser : chaque étape peut alors se confirmer à la main.</li>
+<li>Seules <strong>des requêtes de données ouvertes</strong> quittent le téléphone (voir ci-dessous), sans identifiant, sans cookie.</li>
+<li>Vos parcours, carnet, scores, badges et réglages restent dans le stockage privé de l'app.</li>
+<li>Jalono est gratuite et <strong>contient des publicités</strong> (Unity Ads), affichées seulement après votre choix. Unity est le seul tiers qui reçoit des données de l'app.</li>
+</ul>
+<h2>Requêtes de données ouvertes</h2>
+<p>Pour construire un circuit autour d'un lieu, l'app interroge des services publics : <strong>OpenStreetMap (API Overpass)</strong> pour les lieux, <strong>Wikidata</strong> pour les faits et les noms,
+<strong>Wikipédia</strong> pour de courts extraits. La requête contient une zone <strong>arrondie à environ 1 km</strong> autour du lieu choisi (ou de votre position au moment de la création) et un rayon ; pas votre position précise, pas d'identifiant, pas de cookie.
+Ces services voient comme tout site web l'adresse IP de votre connexion et leur politique s'applique (<a href="https://wikimediafoundation.org/wiki/Special:MyLanguage/Policy:Privacy_policy">Wikimedia</a>, <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a>).
+La recherche de ville envoie le nom que vous tapez à Wikidata. Les résultats sont gardés sur le téléphone (cache d'un mois, effaçable dans les réglages) : un parcours déjà chargé se joue hors ligne.</p>
+<p><strong>Fond de carte OpenStreetMap (facultatif, désactivé par défaut)</strong> : si vous l'activez, quelques tuiles de carte près de la prochaine étape sont chargées depuis les serveurs d'OpenStreetMap, qui reçoivent alors l'adresse IP et les coordonnées de ces tuiles.</p>
+<h2>Parcours, codes, fichiers</h2>
+<p>Un parcours se partage sous forme d'un <strong>code texte ou d'un QR</strong> que vous envoyez vous-même (messagerie, etc.) ; il contient le parcours (lieux, énigmes) et jamais vos données personnelles. Un code de résultat contient un nom que vous choisissez, un score, un temps et une date.
+La sauvegarde est un fichier JSON enregistré où vous le décidez avec le sélecteur de fichiers d'Android. Aucun de ces gestes n'utilise de serveur de l'éditeur. Les parcours reçus sont lus avec prudence (types et longueurs bornés, liens https seulement).</p>
+<h2>Publicité (Unity Ads)</h2>
+<p>Jalono est gratuite et financée par une publicité plein écran occasionnelle fournie par <strong>Unity Ads</strong> (Unity Technologies). Elle n'apparaît qu'à l'accueil ou en fin de parcours, au plus une fois toutes les quelques étapes, jamais pendant les deux premiers jours et
+jamais pendant un parcours. <strong>Consentement</strong> : au premier lancement vous choisissez des publicités personnalisées ou non ; tant que vous n'avez pas choisi, le SDK n'est pas initialisé et aucune publicité n'est affichée. Vous changez ce choix dans les réglages. Votre choix est transmis à Unity.</p>
+<p><strong>Données traitées par Unity.</strong> Selon la documentation officielle d'Unity pour la déclaration « Sécurité des données » de Google Play, le SDK Unity Ads collecte et partage : une <strong>position approximative</strong> (déduite notamment de l'adresse IP), des <strong>identifiants d'appareil ou autres, dont l'identifiant publicitaire</strong>, des identifiants personnels, des informations d'<strong>historique d'achat</strong>, des <strong>pages vues et appuis dans l'annonce elle-même</strong>, des <strong>durées d'utilisation de l'app</strong> et des <strong>diagnostics techniques</strong>. Unity indique que ces données sont chiffrées en transit et qu'il propose un moyen de demander leur suppression. Unity décide de ces traitements : lisez la <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de confidentialité de Unity</a>. Barracud'Apps ne reçoit pas ces données. Votre <strong>position précise</strong> n'est jamais transmise à Unity par l'app. Vous pouvez limiter ou réinitialiser l'identifiant publicitaire dans les réglages d'Android (Google &gt; Annonces).</p>
+<h2>Enfants</h2>
+<p>Jalono ne s'adresse pas spécifiquement aux enfants de moins de 13 ans. Elle ne collecte elle-même aucune donnée personnelle ; seul le SDK publicitaire en traite (voir ci-dessus). Le mode « famille » est destiné à des adultes qui jouent avec des enfants.</p>
+<h2>Vos droits</h2>
+<p>Barracud'Apps ne détient aucune donnée vous concernant : il n'y a rien à consulter, rectifier ou supprimer chez nous (pour les données traitées par Unity ou par les services de données ouvertes, adressez-vous à eux). Pour toute question : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. Vous pouvez aussi saisir l'autorité de protection des données de votre pays (en Belgique : l'Autorité de protection des données).</p>
+<h2>Sources et licences</h2>
+<p>Données © contributeurs OpenStreetMap, licence ODbL ; faits et noms Wikidata, CC0 ; extraits Wikipédia, CC BY-SA 4.0 (auteurs dans l'historique de chaque article). Jalono n'est affiliée ni à OpenStreetMap, ni à Wikimedia, ni à Unity.</p>
+<h2>Modifications</h2>
+<p>Toute modification de cette politique sera publiée sur cette page avec sa date d'entrée en vigueur.</p>
+
+<hr>
+
+<h1 id="en">Jalono privacy policy</h1>
+<p><em>Effective 14 December 2026.</em></p>
+<p>Jalono is a walking trail game for cities, built on monuments. It is published by <strong>Barracud'Apps</strong> (contact: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).</p>
+<h2>In short</h2>
+<ul>
+<li><strong>No account, no publisher server, no usage analytics.</strong> Nothing you do in the app is sent to Barracud'Apps.</li>
+<li><strong>Location</strong>: requested only when you start a trail or “around me”. It is read while the app is in the foreground, <strong>processed on your phone</strong> (distance to the stop, validation) and <strong>never sent</strong> or stored. Tracking stops when the app goes to the background. You may refuse: each stop can then be confirmed by hand.</li>
+<li>Only <strong>open-data requests</strong> leave the phone (see below), without identifier or cookie.</li>
+<li>Your trails, logbook, scores, badges and settings stay in the app's private storage.</li>
+<li>Jalono is free and <strong>contains ads</strong> (Unity Ads), shown only after your choice. Unity is the only third party that receives data from the app.</li>
+</ul>
+<h2>Open-data requests</h2>
+<p>To build a circuit around a place, the app queries public services: <strong>OpenStreetMap (Overpass API)</strong> for places, <strong>Wikidata</strong> for facts and names, <strong>Wikipedia</strong> for short extracts. The request contains an area <strong>rounded to about 1 km</strong> around the chosen place (or your position when you create it) and a radius; not your precise position, no identifier, no cookie. Like any website, these services see the IP address of your connection and their own policies apply (<a href="https://wikimediafoundation.org/wiki/Special:MyLanguage/Policy:Privacy_policy">Wikimedia</a>, <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a>). City search sends the name you type to Wikidata. Results are kept on the phone (one-month cache, clearable in Settings): a trail that is already loaded can be played offline.</p>
+<p><strong>OpenStreetMap background (optional, off by default)</strong>: if you enable it, a few map tiles near the next stop are loaded from OpenStreetMap servers, which then receive the IP address and the coordinates of those tiles.</p>
+<h2>Trails, codes, files</h2>
+<p>A trail is shared as a <strong>text code or a QR</strong> that you send yourself (messaging, etc.); it contains the trail (places, riddles) and never your personal data. A result code contains a name you choose, a score, a time and a date. A backup is a JSON file saved wherever you choose with Android's file picker. None of these use a publisher server. Received trails are read defensively (bounded types and lengths, https links only).</p>
+<h2>Advertising (Unity Ads)</h2>
+<p>Jalono is free and funded by an occasional full-screen ad served by <strong>Unity Ads</strong> (Unity Technologies). It appears only on the home screen or at the end of a trail, at most once every few stops, never during the first two days and never during a trail. <strong>Consent</strong>: on first launch you choose personalised or non-personalised ads; until you choose, the SDK is not initialised and no ad is shown. You can change this in Settings. Your choice is passed to Unity.</p>
+<p><strong>Data processed by Unity.</strong> According to Unity's official documentation for the Google Play Data safety form, the Unity Ads SDK collects and shares: <strong>approximate location</strong> (derived in particular from the IP address), <strong>device or other identifiers, including the advertising ID</strong>, personal identifiers, <strong>purchase history</strong> information, <strong>page views and taps within the ad itself</strong>, <strong>app usage times</strong> and <strong>technical diagnostics</strong>. Unity states that this data is encrypted in transit and that it provides a way to request deletion. Unity decides on this processing: please read <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a>. Barracud'Apps does not receive this data. Your <strong>precise location</strong> is never passed to Unity by the app. You can limit or reset the advertising ID in Android settings (Google &gt; Ads).</p>
+<h2>Children</h2>
+<p>Jalono is not specifically directed at children under 13. It collects no personal data itself; only the advertising SDK processes some (see above). “Family” mode is meant for adults playing with children.</p>
+<h2>Your rights</h2>
+<p>Barracud'Apps holds no data about you, so there is nothing to access, correct or delete on our side (for data processed by Unity or by the open-data services, contact them). Questions: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. You may also contact your national data protection authority.</p>
+<h2>Sources and licences</h2>
+<p>Data © OpenStreetMap contributors, ODbL; Wikidata facts and names, CC0; Wikipedia extracts, CC BY-SA 4.0 (authors are listed in each article's history). Jalono is not affiliated with OpenStreetMap, Wikimedia or Unity.</p>
+<h2>Changes</h2>
+<p>Any change to this policy will be published on this page with its effective date.</p>
+</main>
+</body>
+</html>
