@@ -20,25 +20,25 @@ em { color: var(--muted); }
 <body>
 <main>
 <h1>Politique de confidentialité de Fabulo</h1>
-<p><em>En vigueur depuis le 15 décembre 2026. <a href="#en">English version below.</a></em></p>
-<p>Fabulo est un jeu d'élevage de créatures légendaires, joué hors ligne, sur ordinateur (macOS, Windows, Linux) et sur Android.
+<p><em>En vigueur depuis le 15 décembre 2026 (version 1.1.0). <a href="#en">English version below.</a></em></p>
+<p>Fabulo est un jeu d'élevage de créatures légendaires, gratuit, joué hors ligne, sur ordinateur (macOS, Windows, Linux) et sur Android.
 Il est édité par Barracud'Apps (contact : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).</p>
 
 <h2>En bref</h2>
 <ul>
-<li>Aucun compte, aucun serveur de l'éditeur, aucune statistique d'usage, aucun pistage, aucun jeu en ligne. Rien de ce que vous faites dans le jeu
-n'est envoyé à Barracud'Apps ni à quiconque.</li>
+<li>Aucun compte, aucun serveur de l'éditeur, aucune statistique d'usage, aucun jeu en ligne. Rien de ce que vous faites dans le jeu
+n'est envoyé à Barracud'Apps.</li>
 <li>Votre sanctuaire et vos réglages restent dans le dossier privé du jeu, sur votre appareil.</li>
-<li><strong>Sur ordinateur et dans la version Google Play : aucune publicité, aucun SDK tiers.</strong> La version Android de Google Play ne
-déclare même pas l'autorisation Internet.</li>
-<li>Seule la version Android gratuite distribuée sur GitHub peut afficher une publicité Unity Ads, rarement, et seulement si vous l'acceptez
-(voir plus bas).</li>
+<li><strong>Sur ordinateur (macOS, Windows, Linux) : aucune publicité, aucun SDK tiers.</strong></li>
+<li><strong>Sur Android</strong> (version Google Play <code>be.barracudapps.fabulo</code> et version GitHub <code>be.barracudapps.fabulo.github</code>) :
+le jeu est gratuit et affiche une petite <strong>bannière publicitaire Unity Ads</strong>, après votre choix entre publicités personnalisées et
+non personnalisées (voir plus bas).</li>
 <li>Fabulo ne demande ni la position, ni la caméra, ni le micro, ni les contacts, ni l'accès à vos fichiers.</li>
 </ul>
 
 <h2>Données sur votre appareil</h2>
 <p>Le jeu enregistre dans son dossier privé (le dossier de données de l'application du système) : vos réglages (langue, thème, taille du texte,
-mode temps réel, choix publicitaire de la version GitHub) et votre sanctuaire (créatures, couvées, marché simulé, carnet), avec une copie de la
+mode temps réel, choix publicitaire sur Android) et votre sanctuaire (créatures, couvées, marché simulé, carnet), avec une copie de la
 veille en cas d'erreur. Désinstaller le jeu (ou supprimer ce dossier) efface tout. Ces fichiers ne quittent jamais votre appareil, sauf si vous
 les exportez vous-même.</p>
 
@@ -50,53 +50,60 @@ Rien n'est envoyé automatiquement. Le code QR affiché contient le même texte 
 
 <h2>Liens</h2>
 <p>Les sources des légendes et cette page s'ouvrent dans votre navigateur, qui applique sa propre politique. Le jeu lui-même ne fait aucune
-requête réseau.</p>
+requête réseau ; sur Android, seul le SDK publicitaire Unity en fait (voir ci-dessous).</p>
 
 <h2>Vibrations (Android)</h2>
 <p>De légers retours haptiques utilisent le vibreur. Aucune donnée n'est concernée.</p>
 
-<h2>Publicité — version GitHub pour Android seulement (Unity Ads)</h2>
-<p>La version Android gratuite publiée sur GitHub (identifiant <code>be.barracudapps.fabulo.github</code>) peut afficher une publicité plein
-écran fournie par Unity Ads (Unity Technologies) : seulement juste après avoir clos une journée de jeu, au plus une fois toutes les cinq journées
-et vingt minutes, jamais le premier jour, jamais pendant que vous soignez vos créatures ou qu'une fenêtre est ouverte.</p>
-<p><strong>Consentement.</strong> Au premier lancement, vous choisissez : publicités non personnalisées, publicités personnalisées ou <strong>aucune
-publicité</strong>. Tant que vous n'avez pas choisi, et si vous refusez, le SDK Unity n'est pas initialisé et aucune publicité n'est affichée.
-Vous pouvez changer d'avis à tout moment : Réglages, « Changer mon choix ».</p>
+<h2>Publicité — Android seulement (Unity Ads)</h2>
+<p>Sur Android, les deux versions (Google Play et GitHub) affichent une bannière fournie par Unity Ads (Unity Technologies), en bas de l'écran,
+sur les écrans calmes seulement (sanctuaire, fiche d'une créature, marché, bestiaire). Elle n'apparaît jamais pendant une éclosion ou une naissance,
+une épreuve, une fenêtre de dialogue, dans les réglages ou sur l'écran de nouvelle partie, et la place qu'elle occupe est réservée : elle ne cache
+aucune commande. Il n'y a ni publicité plein écran, ni vidéo, ni achat dans le jeu. Sur ordinateur, il n'y a aucune publicité.</p>
+<p><strong>Consentement.</strong> Au premier lancement, vous choisissez entre <strong>publicités personnalisées</strong> et <strong>publicités non
+personnalisées</strong> (refus de la personnalisation). Tant que vous n'avez pas choisi, le SDK Unity n'est pas initialisé et aucune bannière n'est
+affichée. Votre choix est transmis à Unity par son interface de consentement (« gdpr.consent ») : si vous refusez la personnalisation, Unity est
+informé que vous refusez la publicité ciblée et les bannières restent affichées sans personnalisation — c'est ce qui permet au jeu d'être gratuit.
+Vous pouvez changer d'avis à tout moment : Réglages, « Changer mon choix ». Pendant une annonce, l'icône de confidentialité d'Unity permet aussi
+de demander l'opposition ou la suppression de vos données.</p>
+<p><strong>Identifiant publicitaire.</strong> Le SDK Unity ajoute l'autorisation Android <code>AD_ID</code> et peut lire l'identifiant publicitaire de
+l'appareil (utilisé pour la personnalisation si vous l'acceptez, et pour la mesure et la lutte contre la fraude). Vous pouvez le réinitialiser ou
+le supprimer dans les paramètres Android (Confidentialité &gt; Annonces). Les autorisations Internet et d'état du réseau viennent elles aussi du SDK.</p>
 <p><strong>Données traitées par Unity.</strong> Selon la documentation d'Unity pour la déclaration « Sécurité des données » de Google Play, le SDK
-Unity Ads collecte et partage notamment une position approximative (déduite de l'adresse IP), des identifiants d'appareil dont l'identifiant
-publicitaire, des interactions avec l'annonce, des durées d'utilisation de l'app et des diagnostics techniques ; Unity indique chiffrer ces
-données en transit et proposer leur suppression. C'est Unity qui décide de ces traitements : voir la
-<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de confidentialité de Unity</a>. Barracud'Apps ne reçoit pas
-ces données. L'autorisation Internet de cette version vient du SDK Unity ; le jeu, lui, fonctionne entièrement hors ligne.</p>
+Unity Ads collecte et partage une position approximative, des identifiants personnels et d'appareil (dont l'identifiant publicitaire), un historique
+d'achats, les vues et appuis dans l'annonce elle-même (pas pendant le jeu), des durées d'utilisation de l'app et des diagnostics techniques ; Unity
+indique chiffrer ces données en transit et proposer leur suppression. C'est Unity qui décide de ces traitements : voir la
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de confidentialité de Unity</a>. Barracud'Apps ne reçoit pas ces données.</p>
 
 <h2>Enfants</h2>
-<p>Fabulo ne collecte aucune donnée personnelle. La version GitHub, si vous acceptez la publicité, transmet à Unity les données décrites ci-dessus ;
-pour un enfant, choisissez « Aucune publicité » ou installez la version sans publicité.</p>
+<p>Fabulo s'adresse aux joueurs de 13 ans et plus. Le jeu lui-même ne collecte aucune donnée personnelle ; sur Android, la bannière transmet à Unity
+les données décrites ci-dessus. Pour un enfant, choisissez « publicités non personnalisées » ou jouez sur ordinateur, sans publicité.</p>
 
 <h2>Vos droits</h2>
 <p>Barracud'Apps ne détenant aucune donnée vous concernant, il n'y a rien à consulter, rectifier ou effacer chez nous. Pour les données de
-publicité de la version GitHub, adressez-vous à Unity (lien ci-dessus). Pour toute question : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.
+publicité sur Android, adressez-vous à Unity (lien ci-dessus). Pour toute question : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.
 Vous pouvez aussi saisir l'Autorité de protection des données (Belgique).</p>
 
 <h2>Changements</h2>
-<p>Toute modification de cette politique sera publiée sur cette page avec sa date.</p>
+<p>Toute modification de cette politique sera publiée sur cette page avec sa date. 15 décembre 2026 (1.1.0) : le jeu devient gratuit partout ;
+bannière Unity sur Android (les deux versions) ; plus de publicité plein écran ; aucune publicité sur ordinateur.</p>
 
 <hr>
 <h1 id="en">Fabulo Privacy Policy</h1>
-<p><em>Effective 15 December 2026.</em></p>
-<p>Fabulo is an offline breeding game of legendary creatures for computers (macOS, Windows, Linux) and Android, published by Barracud'Apps
+<p><em>Effective 15 December 2026 (version 1.1.0).</em></p>
+<p>Fabulo is a free, offline breeding game of legendary creatures for computers (macOS, Windows, Linux) and Android, published by Barracud'Apps
 (<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).</p>
 <h2>In short</h2>
 <ul>
-<li>No account, no publisher server, no usage statistics, no tracking, no online play. Nothing you do in the game is sent to Barracud'Apps or anyone.</li>
+<li>No account, no publisher server, no usage statistics, no online play. Nothing you do in the game is sent to Barracud'Apps.</li>
 <li>Your sanctuary and settings stay in the game's private folder on your device.</li>
-<li><strong>On computers and in the Google Play version: no ads and no third-party SDK.</strong> The Google Play Android version does not even
-declare the Internet permission.</li>
-<li>Only the free Android version distributed on GitHub may show a Unity Ads advert, rarely, and only if you agree (see below).</li>
+<li><strong>On computers (macOS, Windows, Linux): no ads and no third-party SDK.</strong></li>
+<li><strong>On Android</strong> (Google Play version <code>be.barracudapps.fabulo</code> and GitHub version <code>be.barracudapps.fabulo.github</code>):
+the game is free and shows a small <strong>Unity Ads banner</strong>, after you choose between personalised and non-personalised ads (see below).</li>
 <li>Fabulo never asks for location, camera, microphone, contacts or access to your files.</li>
 </ul>
 <h2>Data on your device</h2>
-<p>The game stores in its private app-data folder your settings (language, theme, text size, real-time mode, the GitHub version's ad choice) and
+<p>The game stores in its private app-data folder your settings (language, theme, text size, real-time mode, your ad choice on Android) and
 your sanctuary (creatures, broods, simulated market, journal), plus the previous day's copy in case of error. Uninstalling the game (or deleting
 that folder) erases everything. These files never leave your device unless you export them yourself.</p>
 <h2>Exports and gifts between friends</h2>
@@ -104,27 +111,35 @@ that folder) erases everything. These files never leave your device unless you e
 the system share sheet and you choose the destination app. A creature file contains its name, genes, skills, record, part of its pedigree and the
 name you gave your sanctuary. Nothing is sent automatically. The QR code shown holds the same text and never leaves the screen.</p>
 <h2>Links</h2>
-<p>Legend sources and this page open in your browser, under its own policy. The game itself makes no network request.</p>
+<p>Legend sources and this page open in your browser, under its own policy. The game itself makes no network request; on Android only the Unity
+advertising SDK does (see below).</p>
 <h2>Vibration (Android)</h2>
 <p>Light haptic feedback uses the vibrator. No data is involved.</p>
-<h2>Advertising — GitHub Android version only (Unity Ads)</h2>
-<p>The free Android version published on GitHub (<code>be.barracudapps.fabulo.github</code>) may show a full-screen Unity Ads advert, only right
-after you close a game day, at most once every five days and twenty minutes, never on the first day, never while you are caring for your creatures
-or while a window is open.</p>
-<p><strong>Consent.</strong> On first launch you choose: non-personalised ads, personalised ads, or <strong>no ads at all</strong>. Until you choose,
-and if you refuse, the Unity SDK is not initialised and no advert is shown. Change your mind any time in Settings, « Change my choice ».</p>
+<h2>Advertising — Android only (Unity Ads)</h2>
+<p>On Android, both versions (Google Play and GitHub) show a banner served by Unity Ads (Unity Technologies) at the bottom of calm screens only
+(sanctuary, creature sheet, market, bestiary). It never appears during a hatching or birth, a contest, a dialog, in the settings or on the new-game
+screen, and its space is reserved so it never hides a control. There are no full-screen ads, no videos and no purchases. On computers there are no ads.</p>
+<p><strong>Consent.</strong> On first launch you choose between <strong>personalised ads</strong> and <strong>non-personalised ads</strong> (refusing
+personalisation). Until you choose, the Unity SDK is not initialised and no banner is shown. Your choice is passed to Unity through its consent
+interface (“gdpr.consent”): if you refuse personalisation, Unity is told that you opt out of targeted advertising and banners keep showing without
+personalisation — this is what keeps the game free. Change your mind any time in Settings, “Change my choice”. During an ad, Unity's privacy icon
+also lets you request opt-out or deletion of your data.</p>
+<p><strong>Advertising ID.</strong> The Unity SDK adds the Android <code>AD_ID</code> permission and may read the device's advertising ID (used for
+personalisation if you accept it, and for measurement and fraud prevention). You can reset or delete it in Android settings (Privacy &gt; Ads). The
+Internet and network-state permissions also come from the SDK.</p>
 <p><strong>Data processed by Unity.</strong> According to Unity's documentation for Google Play's Data safety form, the Unity Ads SDK collects and
-shares approximate location (from the IP address), device identifiers including the advertising ID, ad interactions, app usage durations and
-diagnostics; Unity states that this data is encrypted in transit and can be deleted on request. Unity decides on this processing: see
-<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a>. Barracud'Apps does not receive this data.</p>
+shares approximate location, personal and device identifiers (including the advertising ID), purchase history, views and taps within the ad itself
+(not during gameplay), app usage durations and diagnostics; Unity states that this data is encrypted in transit and can be deleted on request. Unity
+decides on this processing: see <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a>. Barracud'Apps does not receive this data.</p>
 <h2>Children</h2>
-<p>Fabulo collects no personal data. If ads are accepted in the GitHub version, Unity receives the data above; for a child, choose « No ads » or
-install an ad-free version.</p>
+<p>Fabulo is intended for players aged 13 and over. The game itself collects no personal data; on Android the banner sends Unity the data above.
+For a child, choose non-personalised ads or play on a computer, without ads.</p>
 <h2>Your rights</h2>
-<p>Barracud'Apps holds no data about you, so there is nothing to access, correct or delete with us. For advertising data in the GitHub version,
+<p>Barracud'Apps holds no data about you, so there is nothing to access, correct or delete with us. For advertising data on Android,
 contact Unity. Questions: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. You may also contact the Belgian Data Protection Authority.</p>
 <h2>Changes</h2>
-<p>Any change to this policy will be published on this page with its date.</p>
+<p>Any change to this policy will be published on this page with its date. 15 December 2026 (1.1.0): the game becomes free everywhere; Unity banner
+on Android (both versions); no more full-screen ads; no ads on computers.</p>
 </main>
 </body>
 </html>
