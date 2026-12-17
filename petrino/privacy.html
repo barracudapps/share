@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pétrino – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Pétrino (Barracud'Apps).">
+<!-- Publié dans barracudapps/share sous petrino/privacy.html → https://barracudapps.github.io/share/petrino/privacy.html -->
+<style>
+:root { --bg: #e9dbc0; --card: #f8f0df; --text: #3a2316; --muted: #6e4c35; --accent: #c98a1c; --line: rgba(58,35,22,.3); }
+@media (prefers-color-scheme: dark) { :root { --bg: #21150e; --card: #2f2018; --text: #f0e3c9; --muted: #d4bc98; --accent: #e2ad4c; --line: rgba(240,227,201,.25); } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 Georgia, "Bitter", serif; }
+main { max-width: 46rem; margin: 1.5rem auto; padding: 1.5rem 1.2rem 3rem; background: var(--card); outline: 1.5px dashed var(--line); outline-offset: -8px; }
+h1 { font-size: 2rem; line-height: 1.1; margin: .3rem 0 .6rem; }
+h2 { font-family: ui-monospace, "Courier New", monospace; font-size: .82rem; text-transform: uppercase; letter-spacing: .12em; margin-top: 2rem; border-top: 2px dashed var(--line); padding-top: .6rem; color: var(--muted); }
+a { color: var(--text); text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+hr { border: 0; border-top: 4px solid var(--accent); margin: 3rem 0; }
+em { color: var(--muted); font-style: normal; }
+@media (max-width: 520px) { main { margin: 0; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité de Pétrino</h1>
+<p><em>En vigueur depuis le 17 décembre 2026.</em> <a href="#en">English version below</a>.</p>
+<p>Pétrino est une application d'aide au pain maison et au levain (planning des fournées, suivi des levains, calculs, carnet). Elle est éditée par
+<strong>Barracud'Apps</strong> (contact : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).</p>
+
+<h2>En bref</h2>
+<ul>
+<li><strong>Aucun compte, aucun serveur de l'éditeur, aucune statistique d'usage, aucune publicité dans la version Google Play.</strong></li>
+<li><strong>La version Google Play n'a pas accès à Internet</strong> (aucune permission réseau) : elle ne peut rien envoyer à personne. Recettes, levains, plans, carnet et photos restent sur votre téléphone.</li>
+<li>Version GitHub (gratuite, téléchargée hors Google Play) : de rares publicités Unity Ads, seulement après votre choix ; voir « Version GitHub » ci-dessous.</li>
+</ul>
+
+<h2>Données sur votre téléphone</h2>
+<p>Vos recettes, levains et rafraîchis, plans de fournée, minuteurs, carnet (notes et appréciations) et réglages sont enregistrés dans un fichier privé de l'application,
+avec une copie de la veille en cas d'erreur. Supprimer un élément l'efface ; « Tout effacer » dans les réglages efface tout ; désinstaller l'application efface tout.</p>
+
+<h2>Photos</h2>
+<p>Vous choisissez vous-même une photo (bocal de levain, fournée) dans le sélecteur de photos d'Android : Pétrino n'a besoin d'aucune autorisation d'accès à vos fichiers ni à l'appareil photo.
+La photo est réduite et réenregistrée <strong>sans ses métadonnées</strong> (ni lieu, ni modèle d'appareil) dans le stockage privé de l'application. Elle n'est jamais envoyée.
+Les photos ne figurent pas dans le fichier de sauvegarde.</p>
+
+<h2>Rappels, minuteurs, widgets, sauvegarde</h2>
+<ul>
+<li><strong>Rappels et minuteurs</strong> : notifications locales planifiées sur le téléphone. Si vous l'autorisez (« Alarmes et rappels »), elles sonnent à la minute près ; sinon Android peut les retarder de quelques minutes. Aucun service de notification distant.</li>
+<li><strong>Widgets</strong> : affichent la prochaine étape et l'état de vos levains à partir de données gardées sur le téléphone.</li>
+<li><strong>Sauvegarde</strong> : fichier JSON que vous enregistrez vous-même, à l'endroit choisi dans le sélecteur d'Android. La restauration lit le fichier que vous choisissez.</li>
+<li><strong>Partage d'une recette</strong> : envoie le texte de la recette à l'application que vous choisissez (feuille de partage d'Android).</li>
+<li><strong>Liens des sources</strong> : s'ouvrent dans votre navigateur ; ces sites sont régis par leur propre politique.</li>
+</ul>
+
+<h2>Version GitHub seulement : publicité (Unity Ads)</h2>
+<p><strong>La version Google Play de Pétrino ne contient aucune publicité ni aucun SDK publicitaire ; cette section ne la concerne pas.</strong></p>
+<p>La version GitHub (gratuite, identifiant <code>be.barracudapps.petrino.github</code>) peut afficher de rares publicités plein écran fournies par <strong>Unity Ads</strong> (Unity Technologies) :
+seulement au retour sur l'accueil, au plus une fois toutes les quelques actions, jamais pendant une saisie, jamais pendant les trois premiers jours. Au premier lancement, vous choisissez entre publicités
+personnalisées et non personnalisées ; tant que vous n'avez pas choisi, le SDK n'est pas initialisé. Vous pouvez changer ce choix dans les réglages.</p>
+<p><strong>Vos recettes, levains et photos ne sont jamais transmis à Unity.</strong> Selon la documentation officielle d'Unity pour la déclaration « Sécurité des données » de Google Play, le SDK Unity Ads collecte et partage de lui-même
+une position approximative (déduite notamment de l'adresse IP), des identifiants d'appareil dont l'identifiant publicitaire, des informations d'historique d'achat, les interactions avec l'annonce, des durées d'utilisation de l'app
+et des diagnostics techniques. C'est Unity qui décide de ces traitements : voir la <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de confidentialité d'Unity</a>. Barracud'Apps ne reçoit pas ces données.
+Dans cette version, l'autorisation Internet ne sert qu'aux annonces.</p>
+
+<h2>Enfants</h2>
+<p>Pétrino ne s'adresse pas aux enfants (public visé : 13 ans et plus) et ne collecte aucune donnée personnelle.</p>
+
+<h2>Vos droits</h2>
+<p>Barracud'Apps ne détient aucune donnée vous concernant : il n'y a rien à consulter, rectifier ou supprimer chez nous. Pour toute question :
+<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. Vous pouvez aussi saisir l'autorité de protection des données de votre pays (en Belgique : l'Autorité de protection des données).</p>
+
+<h2>Modifications</h2>
+<p>Toute modification de cette politique sera publiée sur cette page avec sa date d'entrée en vigueur.</p>
+
+<hr>
+
+<h1 id="en">Pétrino privacy policy</h1>
+<p><em>Effective 17 December 2026.</em></p>
+<p>Pétrino is a home bread and sourdough companion (bake planning, starter tracking, baker's math, bake journal), published by <strong>Barracud'Apps</strong>
+(contact: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).</p>
+
+<h2>In short</h2>
+<ul>
+<li><strong>No account, no publisher server, no usage analytics, no ads in the Google Play version.</strong></li>
+<li><strong>The Google Play version has no Internet access</strong> (no network permission): it cannot send anything to anyone. Recipes, starters, plans, journal and photos stay on your phone.</li>
+<li>GitHub version (free, downloaded outside Google Play): rare Unity Ads, only after your choice; see “GitHub version” below.</li>
+</ul>
+
+<h2>Data on your phone</h2>
+<p>Your recipes, starters and feedings, bake plans, timers, journal (notes and ratings) and settings are stored in a private file of the app, with the previous day's copy in case of error.
+Deleting an item erases it; “Erase everything” in the settings erases everything; uninstalling the app erases everything.</p>
+
+<h2>Photos</h2>
+<p>You pick a photo yourself (starter jar, bake) with Android's photo picker: Pétrino needs no permission to your files or camera. The photo is resized and saved again <strong>without its metadata</strong>
+(no location, no device model) in the app's private storage. It is never sent. Photos are not included in the backup file.</p>
+
+<h2>Reminders, timers, widgets, backup</h2>
+<ul>
+<li><strong>Reminders and timers</strong>: local notifications scheduled on the phone. If you allow it (“Alarms &amp; reminders”), they ring on the minute; otherwise Android may delay them by a few minutes. No remote notification service.</li>
+<li><strong>Widgets</strong>: show the next step and your starters' status from data kept on the phone.</li>
+<li><strong>Backup</strong>: a JSON file you save yourself, where you choose in Android's file picker. Restoring reads the file you choose.</li>
+<li><strong>Sharing a recipe</strong>: sends the recipe text to the app you choose (Android share sheet).</li>
+<li><strong>Source links</strong>: open in your browser; those sites are governed by their own policies.</li>
+</ul>
+
+<h2>GitHub version only: advertising (Unity Ads)</h2>
+<p><strong>The Google Play version of Pétrino contains no ads and no advertising SDK; this section does not apply to it.</strong></p>
+<p>The GitHub version (free, identifier <code>be.barracudapps.petrino.github</code>) may show rare full-screen ads provided by <strong>Unity Ads</strong> (Unity Technologies): only when you return to the home screen, at most once every several actions,
+never while you type, never during the first three days. At first launch you choose between personalised and non-personalised ads; until you choose, the SDK is not initialised. You can change this in the settings.</p>
+<p><strong>Your recipes, starters and photos are never passed to Unity.</strong> According to Unity's official documentation for Google Play's “Data safety” form, the Unity Ads SDK itself collects and shares an approximate location (derived from the IP address, among others),
+device identifiers including the advertising ID, purchase history information, interactions with the ad, app usage durations and technical diagnostics. Unity decides on this processing: see
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a>. Barracud'Apps does not receive this data. In this version, the Internet permission is used for ads only.</p>
+
+<h2>Children</h2>
+<p>Pétrino is not aimed at children (target audience: 13 and over) and collects no personal data.</p>
+
+<h2>Your rights</h2>
+<p>Barracud'Apps holds no data about you: there is nothing for us to give access to, correct or delete. Questions: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.
+You may also contact your country's data protection authority (in Belgium: the Data Protection Authority).</p>
+
+<h2>Changes</h2>
+<p>Any change to this policy will be published on this page with its effective date.</p>
+</main>
+</body>
+</html>
