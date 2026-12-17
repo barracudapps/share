@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repero – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Repero (Barracud'Apps).">
+<!-- Publiée dans barracudapps/share sous repero/privacy.html → https://barracudapps.github.io/share/repero/privacy.html -->
+<style>
+:root { --bg: #eef2f7; --text: #0d1a2b; --muted: #4f6075; --sign: #0b4ea2; --plate: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #07111f; --text: #eaf1fa; --muted: #9db0c7; --sign: #1760c4; --plate: #0e1c2e; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 Barlow, "Helvetica Neue", Arial, system-ui, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+.p { display: inline-grid; place-items: center; width: 2.6rem; height: 2.6rem; background: var(--sign); color: #fff; border-radius: .45rem; box-shadow: inset 0 0 0 .18rem var(--sign), inset 0 0 0 .32rem #fff; font-weight: 800; font-size: 1.7rem; vertical-align: middle; margin-right: .5rem; }
+h1 { font-size: 2rem; line-height: 1.1; margin: .5rem 0; }
+h2 { font-size: .9rem; text-transform: uppercase; letter-spacing: .08em; margin-top: 2rem; background: var(--sign); color: #fff; padding: .4rem .7rem; border-radius: .4rem; }
+section.en { margin-top: 3.5rem; padding-top: 1rem; border-top: .4rem dashed var(--muted); }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+em { color: var(--muted); font-style: normal; }
+code { background: var(--plate); padding: 0 .25rem; border-radius: .2rem; }
+</style>
+</head>
+<body>
+<main>
+<h1><span class="p">P</span>Politique de confidentialité de Repero</h1>
+<p><em>En vigueur depuis le 17 décembre 2026.</em> <a href="#en">English version below</a>.</p>
+<p>Repero est une application pour retrouver son véhicule garé et suivre la durée de stationnement. Elle est éditée par
+<strong>Barracud'Apps</strong> (contact : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).</p>
+
+<h2>En bref</h2>
+<ul>
+<li><strong>Votre position ne quitte jamais votre téléphone.</strong> Aucun compte, aucun serveur de l'éditeur, aucune statistique d'usage, aucun traceur.</li>
+<li>La position n'est lue <strong>que lorsque l'application est ouverte</strong> (« Garer ici », « Retrouver ») ; jamais en arrière-plan.</li>
+<li><strong>Version Google Play</strong> (appli payante) : aucune publicité, aucun SDK tiers, et l'application <strong>n'a même pas la permission d'accéder à Internet</strong>.</li>
+<li>Version GitHub (gratuite, téléchargée hors Google Play) : de rares publicités Unity Ads après votre choix ; voir la section dédiée.</li>
+</ul>
+
+<h2>Données gardées sur votre téléphone</h2>
+<p>Pour chaque place : position (latitude, longitude, précision, altitude éventuelle), heure, niveau, numéro de place, note, photo éventuelle,
+minuteur ; vos véhicules (nom, type, couleur) ; vos réglages. Tout est enregistré dans le stockage privé de l'application, avec une copie
+de la veille en cas d'erreur. Les 60 dernières places sont gardées en historique. « Effacer toutes les données » dans les réglages efface tout ;
+désinstaller l'application efface tout.</p>
+
+<h2>Position</h2>
+<p>Repero utilise le service de localisation d'Android (GPS et réseau, sans les services Google Play) uniquement quand vous touchez « Garer ici »
+ou ouvrez « Retrouver », et s'arrête dès que l'application quitte l'écran. La position sert à enregistrer la place et à calculer, sur le téléphone,
+la distance et la direction vers votre véhicule. Elle n'est envoyée à personne. La boussole utilise les capteurs du téléphone.</p>
+<p><strong>Plans et Partager.</strong> Si vous touchez « Plans », la position de la place est transmise à l'application de cartes que vous choisissez ;
+si vous touchez « Partager », un texte contenant la position et un lien OpenStreetMap est remis à l'application de votre choix. Ces applications
+sont alors régies par leurs propres politiques. Repero ne le fait jamais sans votre geste.</p>
+
+<h2>Photo, notifications, Bluetooth</h2>
+<ul>
+<li><strong>Photo</strong> (facultative) : prise par l'appareil photo de votre téléphone ; Repero ne demande pas la permission Caméra. La photo est réduite,
+débarrassée de ses métadonnées (dont la position) et gardée dans le stockage privé de l'application, puis effacée avec la place.</li>
+<li><strong>Minuteur</strong> : alarmes et notifications locales planifiées sur le téléphone ; aucun service de notification distant.</li>
+<li><strong>Détection Bluetooth</strong> (facultative, désactivée par défaut) : si vous l'activez et choisissez votre autoradio, Repero garde son adresse
+sur le téléphone pour reconnaître sa déconnexion et vous proposer « Garer ici ». Aucune recherche d'appareils, aucune position prise sans votre geste.</li>
+<li><strong>Widgets et tuile</strong> : affichent votre place et le temps restant à partir des données du téléphone.</li>
+</ul>
+
+<h2>Publicité — version GitHub seulement (Unity Ads)</h2>
+<p><strong>La version Google Play de Repero ne contient aucune publicité ni aucun SDK publicitaire ; cette section ne la concerne pas.</strong></p>
+<p>La version GitHub (gratuite, identifiant <code>be.barracudapps.repero.github</code>) peut afficher de rares publicités plein écran de
+<strong>Unity Ads</strong> (Unity Technologies) : jamais pendant le guidage vers votre véhicule, jamais juste après « Garer ici », jamais pendant les
+trois premiers jours, au plus une fois toutes les quelques actions. Au premier lancement, vous choisissez entre publicités personnalisées et non
+personnalisées ; tant que vous n'avez pas choisi, le SDK Unity n'est pas initialisé. Choix modifiable dans les réglages.</p>
+<p><strong>Votre position et vos places ne sont jamais transmises à Unity.</strong> Selon la documentation d'Unity pour la déclaration « Sécurité des données »
+de Google Play, le SDK Unity Ads collecte de lui-même une position approximative (déduite notamment de l'adresse IP), des identifiants d'appareil dont
+l'identifiant publicitaire, les interactions avec l'annonce, des durées d'utilisation et des diagnostics techniques. C'est Unity qui décide de ces
+traitements : voir la <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de confidentialité d'Unity</a>.
+Barracud'Apps ne reçoit pas ces données. Vous pouvez réinitialiser ou supprimer l'identifiant publicitaire dans les réglages d'Android.</p>
+
+<h2>Enfants</h2>
+<p>Repero s'adresse aux conducteurs adultes et ne vise pas les enfants. L'application ne collecte aucune donnée personnelle.</p>
+
+<h2>Vos droits</h2>
+<p>Barracud'Apps ne détient aucune donnée vous concernant : il n'y a rien à consulter, rectifier ou supprimer chez nous. Questions :
+<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. Vous pouvez aussi saisir l'autorité de protection des données de votre pays
+(en Belgique : l'Autorité de protection des données).</p>
+
+<h2>Modifications</h2>
+<p>Toute modification sera publiée sur cette page avec sa date d'entrée en vigueur.</p>
+
+<section class="en" id="en" lang="en">
+<h1><span class="p">P</span>Repero privacy policy</h1>
+<p><em>Effective 17 December 2026.</em></p>
+<p>Repero helps you find your parked vehicle and track parking time. It is published by <strong>Barracud'Apps</strong>
+(contact: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>).</p>
+
+<h2>In short</h2>
+<ul>
+<li><strong>Your position never leaves your phone.</strong> No account, no publisher server, no usage analytics, no trackers.</li>
+<li>Location is read <strong>only while the app is open</strong> ("Park here", "Find"); never in the background.</li>
+<li><strong>Google Play version</strong> (paid app): no ads, no third-party SDK, and the app <strong>does not even have the Internet permission</strong>.</li>
+<li>GitHub version (free, downloaded outside Google Play): rare Unity Ads after your choice; see the dedicated section.</li>
+</ul>
+
+<h2>Data kept on your phone</h2>
+<p>For each spot: position (latitude, longitude, accuracy, altitude if any), time, level, spot number, note, optional photo, timer; your vehicles
+(name, type, colour); your settings. Everything is stored in the app's private storage, with a copy from the previous day in case of error. The last
+60 spots are kept as history. "Erase all data" in the settings erases everything; uninstalling the app erases everything.</p>
+
+<h2>Location</h2>
+<p>Repero uses Android's location service (GPS and network, without Google Play services) only when you tap "Park here" or open "Find", and stops as
+soon as the app leaves the screen. The position is used to save the spot and to compute, on the phone, the distance and direction to your vehicle. It is
+sent to no one. The compass uses the phone's sensors.</p>
+<p><strong>Maps and Share.</strong> If you tap "Maps", the spot's position is handed to the maps app you choose; if you tap "Share", a text with the
+position and an OpenStreetMap link is handed to the app of your choice. Those apps are governed by their own policies. Repero never does this without your action.</p>
+
+<h2>Photo, notifications, Bluetooth</h2>
+<ul>
+<li><strong>Photo</strong> (optional): taken with your phone's camera app; Repero does not request the Camera permission. The photo is downscaled,
+stripped of its metadata (including location) and kept in the app's private storage, then erased with the spot.</li>
+<li><strong>Timer</strong>: local alarms and notifications scheduled on the phone; no remote notification service.</li>
+<li><strong>Bluetooth detection</strong> (optional, off by default): if you turn it on and pick your car radio, Repero keeps its address on the phone to
+recognise its disconnection and suggest "Park here". No device scanning, no position taken without your action.</li>
+<li><strong>Widgets and tile</strong>: show your spot and the time left from data on the phone.</li>
+</ul>
+
+<h2>Advertising — GitHub version only (Unity Ads)</h2>
+<p><strong>The Google Play version of Repero contains no ads and no advertising SDK; this section does not apply to it.</strong></p>
+<p>The GitHub version (free, id <code>be.barracudapps.repero.github</code>) may show rare full-screen ads from <strong>Unity Ads</strong> (Unity
+Technologies): never while guiding you to your vehicle, never right after "Park here", never during the first three days, at most once every few
+actions. On first launch you choose between personalised and non-personalised ads; until you choose, the Unity SDK is not initialised. You can change
+this in the settings.</p>
+<p><strong>Your position and your spots are never sent to Unity.</strong> According to Unity's documentation for Google Play's Data safety form, the
+Unity Ads SDK itself collects approximate location (derived notably from the IP address), device identifiers including the advertising ID, ad
+interactions, usage durations and technical diagnostics. Unity decides on this processing: see
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a>. Barracud'Apps does not receive these data.
+You can reset or delete the advertising ID in Android's settings.</p>
+
+<h2>Children</h2>
+<p>Repero is meant for adult drivers and is not directed at children. The app collects no personal data.</p>
+
+<h2>Your rights</h2>
+<p>Barracud'Apps holds no data about you: there is nothing to access, correct or delete on our side. Questions:
+<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. You may also contact the data protection authority of your country
+(in Belgium: the Data Protection Authority).</p>
+
+<h2>Changes</h2>
+<p>Any change will be published on this page with its effective date.</p>
+</section>
+</main>
+</body>
+</html>
