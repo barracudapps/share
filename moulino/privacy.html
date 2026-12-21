@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moulino – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Moulino (Barracud'Apps).">
+<!-- Publié dans barracudapps/share sous moulino/privacy.html → https://barracudapps.github.io/share/moulino/privacy.html -->
+<style>
+:root { --bg: #EFE6CF; --text: #1D1B16; --muted: #4B473C; --accent: #C4362B; --line: #1E4638; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0F2621; --text: #EFE6CF; --muted: #CFC6AD; --accent: #E1574A; --line: #9CC7B4; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; }
+h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 3px double var(--line); padding-bottom: .3rem; text-transform: uppercase; letter-spacing: .05em; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 3px double var(--line); margin: 3rem 0; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité de Moulino</h1>
+<p><em>En vigueur depuis le 21 décembre 2026.</em> <a href="#en">English version below</a>.</p>
+<p>Moulino est un carnet de pêche : prises (photos, taille, poids, technique, conditions), sorties, spots sur une carte, matériel,
+fiches espèces et règles de pêche. Elle est éditée par <strong>Barracud'Apps</strong> (contact :
+<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>) et concerne les applications Android
+<code>be.barracudapps.moulino</code> (Google Play) et <code>be.barracudapps.moulino.github</code> (version GitHub gratuite).</p>
+<h2>En bref</h2>
+<ul>
+<li><strong>Aucun compte, aucun serveur de l'éditeur, aucune statistique d'usage.</strong> Rien de ce que vous saisissez n'est envoyé à Barracud'Apps.</li>
+<li>Vos prises, photos, spots, positions, permis, matériel et notes restent dans le stockage privé de l'app sur votre téléphone.</li>
+<li><strong>Vos spots ne quittent jamais le téléphone</strong>, sauf si vous en partagez un vous-même (bouton « Partager la position », avec confirmation). Une fiche de prise partagée en image ne contient ni position ni nom de spot.</li>
+<li>La version Google Play ne contient <strong>aucune publicité</strong> ni aucun SDK de suivi.</li>
+<li>La version GitHub gratuite affiche de rares <strong>publicités Unity</strong>, après votre choix (personnalisées ou non). Aucune position ni donnée de pêche n'est transmise à la régie.</li>
+</ul>
+<h2>Données sur votre téléphone</h2>
+<p>Tout ce que vous saisissez est enregistré dans un fichier privé de l'app, avec une copie de secours de la veille ; les photos sont
+rangées à part, dans le même stockage privé. Rien ne quitte le téléphone, sauf si <strong>vous</strong> exportez une sauvegarde (JSON,
+photos comprises) ou un tableau CSV de vos prises : vous choisissez alors l'emplacement du fichier. Supprimer un élément l'efface ;
+désinstaller l'app efface tout.</p>
+<h2>Position</h2>
+<p>Moulino demande l'accès à la position <strong>seulement quand vous touchez « Ma position »</strong> (nouveau spot, position d'une
+prise) et jamais en arrière-plan. La position est gardée sur le téléphone avec le spot ou la prise. Vous pouvez refuser : les spots
+se placent alors à la main sur la carte.</p>
+<h2>Carte</h2>
+<p>Le fond de carte vient d'OpenFreeMap (tuiles OpenStreetMap). Pour afficher la carte, l'app télécharge des tuiles génériques
+(numéros de zoom et de case) : le serveur de cartes voit donc la zone affichée et votre adresse IP, comme pour tout site de cartes,
+mais ne reçoit ni vos spots ni vos prises. Les tuiles vues sont gardées sur le téléphone pour un usage hors ligne.
+<a href="https://openfreemap.org">openfreemap.org</a>.</p>
+<h2>Météo</h2>
+<p>Si vous touchez « Relever la météo », l'app demande la prévision à MET Norway (institut météorologique norvégien) pour une position
+<strong>arrondie à 0,1° (environ 10 km)</strong> : jamais votre spot exact. Rien n'est envoyé tant que vous ne touchez pas ce bouton, que
+vous pouvez masquer dans les réglages. <a href="https://api.met.no/doc/TermsOfService">api.met.no</a>.</p>
+<h2>Photos</h2>
+<p>Les photos viennent de l'appareil photo (par l'application photo d'Android) ou du sélecteur de photos : Moulino ne reçoit que
+l'image prise ou choisie (aucun accès à votre galerie), la réduit et la garde dans son stockage privé. L'original choisi n'est ni
+copié ni envoyé.</p>
+<h2>Notifications</h2>
+<p>Les rappels (permis à renouveler, entretien du matériel, ouverture saisie) sont des notifications locales planifiées sur le
+téléphone, une par jour au plus ; vous pouvez les désactiver dans les réglages de l'app ou d'Android.</p>
+<h2>Achats (version Google Play)</h2>
+<p>L'achat unique « premium » passe par Google Play. Barracud'Apps ne reçoit ni votre identité ni vos moyens de paiement ; l'app
+apprend seulement que l'achat est possédé. Voir la politique de confidentialité de Google.</p>
+<h2>Publicité (version GitHub uniquement)</h2>
+<p>La version GitHub utilise Unity Ads (Unity Technologies). Au premier lancement, vous choisissez des publicités personnalisées ou non
+personnalisées ; le SDK n'est initialisé qu'après ce choix, modifiable dans les réglages. Unity peut traiter l'identifiant publicitaire,
+des informations sur l'appareil et la position approximative déduite de l'adresse IP, selon sa propre politique :
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal</a>. Moulino ne transmet jamais vos spots, vos
+positions ni vos prises à Unity. Aucune publicité n'apparaît pendant une sortie en cours, une saisie ou dans une notification.</p>
+<h2>Enfants</h2>
+<p>Moulino ne s'adresse pas aux enfants de moins de 13 ans et ne collecte sciemment aucune donnée les concernant.</p>
+<h2>Vos droits</h2>
+<p>Barracud'Apps ne détenant aucune donnée personnelle vous concernant, il n'y a rien à consulter, corriger ou supprimer chez nous.
+Pour toute question : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. Vous pouvez aussi saisir l'autorité de
+protection des données de votre pays (en Belgique : l'Autorité de protection des données).</p>
+<h2>Modifications</h2>
+<p>En cas de changement, cette page sera mise à jour et sa date d'entrée en vigueur modifiée.</p>
+
+<hr>
+
+<h1 id="en">Moulino privacy policy</h1>
+<p><em>Effective 21 December 2026.</em></p>
+<p>Moulino is a fishing logbook: catches (photos, length, weight, technique, conditions), outings, spots on a map, tackle, species
+sheets and fishing rules. It is published by <strong>Barracud'Apps</strong> (contact:
+<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>) and covers the Android apps <code>be.barracudapps.moulino</code>
+(Google Play) and <code>be.barracudapps.moulino.github</code> (free GitHub version).</p>
+<h2>In short</h2>
+<ul>
+<li><strong>No account, no publisher server, no usage analytics.</strong> Nothing you enter is sent to Barracud'Apps.</li>
+<li>Your catches, photos, spots, positions, permits, tackle and notes stay in the app's private storage on your phone.</li>
+<li><strong>Your spots never leave the phone</strong> unless you share one yourself (“Share the position”, with confirmation). A catch card shared as an image contains no position and no spot name.</li>
+<li>The Google Play version contains <strong>no ads</strong> and no tracking SDK.</li>
+<li>The free GitHub version shows occasional <strong>Unity ads</strong>, after you choose personalized or non-personalized ads. No position or fishing data is passed to the ad network.</li>
+</ul>
+<h2>Data on your phone</h2>
+<p>Everything you enter is saved in a private app file, with a backup copy from the previous day; photos are stored separately in the
+same private storage. Nothing leaves the phone unless <strong>you</strong> export a backup (JSON, photos included) or a CSV table of your
+catches, to a place you choose. Deleting an item erases it; uninstalling the app erases everything.</p>
+<h2>Location</h2>
+<p>Moulino asks for your location <strong>only when you tap “My position”</strong> (new spot, catch position), never in the background.
+The position is kept on the phone with the spot or catch. You may refuse: spots can then be placed by hand on the map.</p>
+<h2>Map</h2>
+<p>The map background comes from OpenFreeMap (OpenStreetMap tiles). To draw the map the app downloads generic tiles (zoom and tile
+numbers): the map server therefore sees the area displayed and your IP address, as with any map website, but never receives your spots
+or catches. Viewed tiles are kept on the phone for offline use. <a href="https://openfreemap.org">openfreemap.org</a>.</p>
+<h2>Weather</h2>
+<p>If you tap “Fill in the weather”, the app asks MET Norway (the Norwegian Meteorological Institute) for the forecast at a position
+<strong>rounded to 0.1° (about 10 km)</strong>: never your exact spot. Nothing is sent until you tap that button, which you can hide in
+the settings. <a href="https://api.met.no/doc/TermsOfService">api.met.no</a>.</p>
+<h2>Photos</h2>
+<p>Photos come from the camera (through Android's camera app) or the photo picker: Moulino only receives the picture taken or chosen
+(no access to your gallery), shrinks it and keeps it in its private storage. The chosen original is neither copied nor sent.</p>
+<h2>Notifications</h2>
+<p>Reminders (permit renewal, tackle maintenance, an opening date you entered) are local notifications scheduled on the phone, at most
+one per day; you can turn them off in the app or in Android settings.</p>
+<h2>Purchases (Google Play version)</h2>
+<p>The one-time “premium” purchase goes through Google Play. Barracud'Apps receives neither your identity nor your payment details; the
+app only learns that the purchase is owned. See Google's privacy policy.</p>
+<h2>Ads (GitHub version only)</h2>
+<p>The GitHub version uses Unity Ads (Unity Technologies). On first launch you choose personalized or non-personalized ads; the SDK is
+initialized only after that choice, which you can change in the settings. Unity may process the advertising ID, device information and
+an approximate location derived from the IP address, under its own policy:
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal</a>. Moulino never passes your spots,
+positions or catches to Unity. No ad appears during a running outing, while you type, or in a notification.</p>
+<h2>Children</h2>
+<p>Moulino is not directed at children under 13 and does not knowingly collect data about them.</p>
+<h2>Your rights</h2>
+<p>Barracud'Apps holds no personal data about you, so there is nothing to access, correct or delete on our side. Questions:
+<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. You may also contact your country's data protection authority.</p>
+<h2>Changes</h2>
+<p>If anything changes, this page will be updated together with its effective date.</p>
+</main>
+</body>
+</html>
