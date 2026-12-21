@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Affuto – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Affuto (Barracud'Apps).">
+<!-- Publiée dans barracudapps/share sous affuto/privacy.html → https://barracudapps.github.io/share/affuto/privacy.html -->
+<style>
+:root { --bg: #F1ECDC; --text: #1D2620; --muted: #56604F; --accent: #C2470A; --line: #C9BFA3; }
+@media (prefers-color-scheme: dark) { :root { --bg: #121916; --text: #E8EBE2; --muted: #A9B3A2; --accent: #FF9550; --line: #34413A; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; border-bottom: 4px solid #FF6A13; padding-bottom: .4rem; }
+h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 2px solid var(--line); margin: 3rem 0; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité d'Affuto</h1>
+<p><em>En vigueur depuis le 21 décembre 2026.</em> <a href="#en">English version below</a>.</p>
+<p>Affuto est un carnet de chasse personnel : prélèvements, plan de tir, territoires sur une carte, battues, matériel, chiens,
+documents et rappels, règles de chasse résumées par région. Elle est éditée par <strong>Barracud'Apps</strong> (contact :
+<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>) et concerne les applications Android
+<code>be.barracudapps.affuto</code> (Google Play) et <code>be.barracudapps.affuto.github</code> (version GitHub gratuite).</p>
+<h2>En bref</h2>
+<ul>
+<li><strong>Aucun compte, aucun serveur de l'éditeur, aucune statistique d'usage.</strong> Rien de ce que vous saisissez n'est envoyé à Barracud'Apps.</li>
+<li>Vos prélèvements, photos, positions, territoires, postes, observations, battues (y compris les noms des participants que vous saisissez), matériel, chiens et documents restent dans le stockage privé de l'app sur votre téléphone.</li>
+<li>Un lieu, une fiche ou une liste n'est partagé que si <strong>vous</strong> appuyez sur « Partager » ; le texte d'une fiche de prélèvement partagée ne contient jamais la position.</li>
+<li>La version Google Play ne contient <strong>aucune publicité</strong> ni SDK de suivi. La version GitHub gratuite affiche de rares <strong>publicités Unity</strong>, après votre choix ; vos positions et vos données ne leur sont jamais transmises.</li>
+</ul>
+<h2>Position</h2>
+<p>Affuto ne mesure votre position que lorsque vous touchez « Ma position » (pour noter le lieu d'un prélèvement ou d'une observation,
+ou vous situer sur la carte). C'est une mesure unique, au premier plan, jamais en arrière-plan. Elle est gardée avec vos données
+sur le téléphone et n'est envoyée nulle part.</p>
+<h2>Cartes</h2>
+<p>Par défaut, la carte est une feuille de terrain dessinée par l'app, sans téléchargement. Si vous choisissez un fond officiel (IGN
+France via la Géoplateforme, Digitaal Vlaanderen), l'app télécharge seulement les tuiles affichées auprès de ces services publics :
+la requête contient les numéros des tuiles et l'adresse IP de votre connexion, comme pour toute page web, mais aucune donnée de
+votre carnet.</p>
+<h2>Photos</h2>
+<p>Les photos sont prises avec l'appareil photo d'Android ou choisies dans le sélecteur de photos : Affuto ne reçoit que l'image,
+la réduit et la garde avec ses données. L'original pris par l'appareil photo est un fichier temporaire effacé aussitôt.</p>
+<h2>Numéro des armes</h2>
+<p>Le seul champ d'identification d'une arme est un « numéro » libre, chiffré sur le téléphone (AES-GCM) avec une clé dérivée d'un
+code que vous choisissez. Le code n'est jamais enregistré ; un code oublié rend les numéros illisibles.</p>
+<h2>Sauvegardes, notifications et widget</h2>
+<p>Vous pouvez enregistrer une sauvegarde complète (JSON) ou un tableau (CSV) à l'emplacement de votre choix ; ces fichiers contiennent
+vos données, dont vos positions : gardez-les en lieu sûr. Les rappels sont des notifications locales ; le widget affiche les espèces
+ouvertes et les échéances du jour, sans position.</p>
+<h2>Achats (version Google Play)</h2>
+<p>L'achat unique « premium » passe par Google Play. Barracud'Apps ne reçoit ni votre identité ni vos moyens de paiement.</p>
+<h2>Publicité (version GitHub uniquement)</h2>
+<p>La version GitHub utilise Unity Ads (Unity Technologies). Au premier lancement, vous choisissez des publicités personnalisées ou non ;
+le SDK n'est initialisé qu'après ce choix, modifiable dans les réglages. Unity peut traiter l'identifiant publicitaire, des
+informations sur l'appareil et une position approximative déduite de l'adresse IP, selon sa politique :
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal</a>.</p>
+<h2>Public</h2>
+<p>Affuto s'adresse aux adultes titulaires d'un permis de chasse et ne collecte sciemment aucune donnée concernant des mineurs.</p>
+<h2>Vos droits</h2>
+<p>Barracud'Apps ne détient aucune donnée vous concernant : supprimer une fiche l'efface, désinstaller l'app efface tout. Pour toute
+question : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.</p>
+
+<hr id="en">
+<h1>Affuto privacy policy</h1>
+<p><em>Effective 21 December 2026.</em></p>
+<p>Affuto is a personal hunting logbook (harvests, shooting plan, territories on a map, driven hunts, gear, dogs, documents and
+reminders, hunting rules summarised by region), published by <strong>Barracud'Apps</strong> (<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>),
+for <code>be.barracudapps.affuto</code> (Google Play) and <code>be.barracudapps.affuto.github</code> (free GitHub version).</p>
+<ul>
+<li><strong>No account, no publisher server, no usage analytics.</strong> Nothing you enter is sent to Barracud'Apps.</li>
+<li>Harvests, photos, positions, territories, posts, sightings, driven hunts (including participant names you enter), gear, dogs and documents stay in the app's private storage on your phone.</li>
+<li><strong>Position</strong> is measured only when you tap “My position”, once, in the foreground, never in the background, and is never sent anywhere.</li>
+<li><strong>Maps</strong>: by default an offline field sheet drawn by the app. If you choose an official base map (IGN France, Digitaal Vlaanderen), only the visible tiles are downloaded from these public services; requests contain tile numbers and your IP address, never logbook data.</li>
+<li>A spot, sheet or list is shared only when <em>you</em> tap “Share”; a shared harvest sheet never contains the position.</li>
+<li>The firearm “number” is encrypted on the phone (AES-GCM) with a key derived from a code you choose; the code is never stored.</li>
+<li>Backups (JSON) and tables (CSV) you export contain your data, including positions: keep them safe.</li>
+<li>The Google Play version contains <strong>no ads</strong> and no tracking SDK; the one-time “premium” purchase goes through Google Play.</li>
+<li>The free GitHub version shows rare <strong>Unity Ads</strong> after your choice (personalised or not); Unity may process the advertising ID, device information and an approximate location derived from the IP address (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal</a>). Your positions and logbook data are never passed to it.</li>
+<li>Affuto is meant for adult licence holders and does not knowingly collect data about minors. Deleting an entry erases it; uninstalling erases everything.</li>
+</ul>
+</main>
+</body>
+</html>
