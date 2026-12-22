@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scello – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Scello (Barracud'Apps).">
+<!-- Publiée dans barracudapps/share sous scello/privacy.html → https://barracudapps.github.io/share/scello/privacy.html -->
+<style>
+:root { --bg: #232527; --paper: #f8f6ef; --ink: #17181a; --faded: #6f6b64; --red: #c8102e; }
+@media (prefers-color-scheme: dark) { :root { --paper: #2b2a26; --ink: #ece6d6; --faded: #aaa496; --red: #f0596c; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+main { max-width: 46rem; margin: 1rem auto 3rem; padding: 1.5rem 1.1rem 2.5rem; background: var(--paper); }
+h1 { font-size: 1.6rem; line-height: 1.2; margin: .3rem 0 .8rem; letter-spacing: .04em; text-transform: uppercase; }
+.seal { display: inline-block; border: 3px solid var(--red); color: var(--red); padding: 0 .5rem; transform: rotate(-4deg); font-weight: 800; letter-spacing: .15em; }
+h2 { font-size: .85rem; text-transform: uppercase; letter-spacing: .12em; margin-top: 2rem; background: var(--ink); color: var(--paper); padding: .35rem .6rem; }
+section.en { margin-top: 3rem; padding-top: 1rem; border-top: 3px double var(--faded); }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+em { color: var(--faded); font-style: normal; }
+code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+<p><span class="seal">SCELLO</span></p>
+<h1>Politique de confidentialité de Scello</h1>
+<p><em>En vigueur depuis le 22 décembre 2026.</em> <a href="#en">English version below</a>.</p>
+<p>Scello est un coffre à garanties : il garde vos preuves d'achat, calcule la garantie légale et surveille les rappels de
+produits. Il est édité par <strong>Barracud'Apps</strong> (contact :
+<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>). Cette politique vaut pour
+<code>be.barracudapps.scello</code> (Google Play) et <code>be.barracudapps.scello.github</code> (version GitHub gratuite).</p>
+
+<h2>En bref</h2>
+<ul>
+<li>Pas de compte, pas de serveur Barracud'Apps, pas de statistiques : vos achats, tickets et photos restent sur votre téléphone.</li>
+<li>La lecture des tickets (reconnaissance du texte) et des codes-barres se fait sur le téléphone.</li>
+<li>Internet sert seulement à <strong>télécharger</strong> des listes publiques de rappels de produits ; rien ne concernant vos achats n'est envoyé.</li>
+<li>La version Google Play n'a aucune publicité et aucun SDK tiers. La version GitHub gratuite affiche de rares publicités Unity, après votre choix.</li>
+</ul>
+
+<h2>Données gardées sur votre téléphone</h2>
+<p>Les achats que vous enregistrez (article, marque, modèle, magasin, prix, dates, numéro de série, lot, code-barres, notes),
+les photos de tickets, d'étiquettes et de produits, vos réparations, et, si vous les saisissez pour les lettres, votre nom,
+adresse, e-mail et téléphone. Tout est stocké dans l'espace privé de l'application. Désinstaller Scello efface tout.
+Les fichiers que vous créez (lettre PDF, dossier de sinistre, export CSV, sauvegarde) sont enregistrés à l'endroit que vous
+choisissez ou passés à l'application de votre choix : c'est vous qui les envoyez, Scello ne les transmet à personne.
+La sauvegarde peut être chiffrée par un mot de passe (AES-256-GCM) que Barracud'Apps ne connaît pas.</p>
+
+<h2>Appareil photo et fichiers</h2>
+<p>Scello n'a pas la permission d'utiliser l'appareil photo ni de lire vos photos : il ouvre l'appareil photo ou le sélecteur
+de fichiers du système, et ne reçoit que l'image ou le document que vous choisissez.</p>
+
+<h2>Rappels de produits (Internet)</h2>
+<p>Une fois par jour au plus (et quand vous touchez « Vérifier maintenant »), Scello télécharge les listes publiques
+<a href="https://rappel.conso.gouv.fr/">RappelConso</a> (data.economie.gouv.fr),
+<a href="https://ec.europa.eu/safety-gate-alerts/screen/webReport">Safety Gate</a> (ec.europa.eu) et
+<a href="https://produitsdangereux.economie.fgov.be/">SPF Economie</a> (economie.fgov.be). Ce sont de simples
+téléchargements, sans cookie, sans identifiant et sans aucune donnée sur vos achats ; la comparaison avec vos achats se fait
+sur le téléphone. Comme pour toute page web, ces serveurs publics voient l'adresse IP de la connexion. Vous pouvez désactiver
+ces vérifications dans les réglages.</p>
+
+<h2>Notifications</h2>
+<p>Rappels de fin de garantie et alertes de rappel de produit, programmés et affichés par le téléphone lui-même.</p>
+
+<h2>Publicité (version GitHub uniquement)</h2>
+<p>La version GitHub utilise Unity Ads (Unity Technologies). Avant toute publicité, vous choisissez des publicités
+personnalisées ou non personnalisées ; le SDK n'est initialisé qu'après ce choix, modifiable dans les réglages. Unity peut
+traiter l'identifiant publicitaire, des informations sur l'appareil et la position approximative déduite de l'adresse IP,
+selon sa propre politique : <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal</a>.
+Scello ne transmet jamais vos achats, tickets ou coordonnées à Unity. Aucune publicité pendant une saisie, la lecture d'un
+ticket, une lettre ou une alerte de rappel.</p>
+
+<h2>Enfants</h2>
+<p>Scello s'adresse aux adultes et ne collecte sciemment aucune donnée concernant des enfants.</p>
+
+<h2>Vos droits</h2>
+<p>Barracud'Apps ne détenant aucune donnée personnelle vous concernant, il n'y a rien à consulter, corriger ou supprimer chez
+nous. Pour une question : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. Vous pouvez aussi vous
+adresser à l'Autorité de protection des données (Belgique).</p>
+
+<h2>Modifications</h2>
+<p>Toute modification sera publiée sur cette page, avec sa date d'entrée en vigueur.</p>
+
+<section class="en" id="en" lang="en">
+<h1>Scello privacy policy</h1>
+<p><em>Effective 22 December 2026.</em></p>
+<p>Scello is a warranty vault: it keeps your proofs of purchase, works out the legal warranty and watches product recalls.
+Published by <strong>Barracud'Apps</strong> (<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>), for
+<code>be.barracudapps.scello</code> (Google Play) and <code>be.barracudapps.scello.github</code> (free GitHub version).</p>
+<h2>In short</h2>
+<ul>
+<li>No account, no Barracud'Apps server, no analytics: your purchases, receipts and photos stay on your phone.</li>
+<li>Receipt text recognition and barcode reading run on the phone.</li>
+<li>Internet is only used to <strong>download</strong> public product recall lists; nothing about your purchases is sent.</li>
+<li>The Google Play version has no ads and no third-party SDK. The free GitHub version shows rare Unity ads, after your choice.</li>
+</ul>
+<h2>Data kept on your phone</h2>
+<p>Your purchases (item, brand, model, store, price, dates, serial number, batch, barcode, notes), photos of receipts, labels
+and products, repairs, and, if you enter them for letters, your name, address, e-mail and phone. Everything is stored in the
+app's private storage; uninstalling Scello deletes it. Files you create (PDF letter, insurance claim file, CSV export, backup)
+are saved where you choose or handed to the app you pick: you send them, Scello sends them to no one. Backups can be encrypted
+with a password (AES-256-GCM) that Barracud'Apps does not know.</p>
+<h2>Camera and files</h2>
+<p>Scello has no camera or photo-library permission: it opens the system camera or file picker and only receives the image or
+document you choose.</p>
+<h2>Product recalls (Internet)</h2>
+<p>At most once a day (and when you tap "Check now"), Scello downloads the public RappelConso (data.economie.gouv.fr), Safety
+Gate (ec.europa.eu) and SPF Economie (economie.fgov.be) lists. These are plain downloads, with no cookie, no identifier and no
+data about your purchases; matching happens on the phone. As with any web page, these public servers see the connection's IP
+address. You can turn these checks off in the settings.</p>
+<h2>Notifications</h2>
+<p>Warranty-end reminders and product recall alerts, scheduled and shown by the phone itself.</p>
+<h2>Advertising (GitHub version only)</h2>
+<p>The GitHub version uses Unity Ads (Unity Technologies). Before any ad, you choose personalised or non-personalised ads; the
+SDK starts only after that choice, which you can change in the settings. Unity may process the advertising ID, device
+information and approximate location derived from the IP address under its own policy:
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal</a>. Scello never sends your
+purchases, receipts or contact details to Unity. No ads while entering a purchase, reading a receipt, writing a letter or on a
+recall alert.</p>
+<h2>Children</h2>
+<p>Scello is meant for adults and does not knowingly collect data about children.</p>
+<h2>Your rights</h2>
+<p>Barracud'Apps holds no personal data about you, so there is nothing to access, correct or delete on our side. Questions:
+<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>. You may also contact the Belgian Data Protection
+Authority.</p>
+<h2>Changes</h2>
+<p>Any change will be published on this page with its effective date.</p>
+</section>
+</main>
+</body>
+</html>
