@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chauffo – Politique de confidentialité</title>
+<meta name="description" content="Politique de confidentialité de l'application Chauffo (Barracud'Apps).">
+<!-- Publiée dans barracudapps/share sous chauffo/privacy.html → https://barracudapps.github.io/share/chauffo/privacy.html -->
+<style>
+:root { --bg: #DBE4DE; --text: #17201C; --muted: #3F4D46; --accent: #1F5E3E; --line: #9AAAA0; }
+@media (prefers-color-scheme: dark) { :root { --bg: #121715; --text: #E6E2D8; --muted: #A9B2AC; --accent: #7CFFB2; --line: #303A35; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+a { color: var(--accent); }
+hr { border: 0; border-top: 2px solid var(--line); margin: 3rem 0; }
+em { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité de Chauffo</h1>
+<p><em>En vigueur depuis le 25 décembre 2026.</em> <a href="#en">English version below</a>.</p>
+<p>Chauffo aide à retrouver des écouteurs, montres, bracelets, enceintes et traceurs Bluetooth égarés : radar « chaud/froid »
+selon la force du signal, sonnerie d'un écouteur encore connecté, dernière position connue (facultative) et historique des
+déconnexions. Elle est éditée par <strong>Barracud'Apps</strong> (contact :
+<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>) et concerne les applications Android
+<code>be.barracudapps.chauffo</code> (Google Play) et <code>be.barracudapps.chauffo.github</code> (version GitHub gratuite).</p>
+<h2>En bref</h2>
+<ul>
+<li>Pas de compte, pas de serveur, pas de télémétrie : vos appareils, photos, lieux et historique restent sur votre téléphone.</li>
+<li>Le radar n'écoute les signaux Bluetooth que pendant que vous l'utilisez ; il s'arrête quand l'app n'est plus à l'écran.</li>
+<li>La version gratuite affiche de temps en temps une publicité Unity Ads, après votre choix (personnalisée ou non).</li>
+</ul>
+<h2>Bluetooth</h2>
+<p>Pendant que le radar tourne, Chauffo lit le nom annoncé, l'adresse Bluetooth et la force du signal des appareils à
+proximité, uniquement pour vous les montrer. L'autorisation « Appareils à proximité » est déclarée pour ne jamais servir à vous
+localiser. Seuls les appareils que vous enregistrez sont gardés, sur votre téléphone. Chauffo lit aussi la liste des appareils
+associés à votre téléphone quand vous en ajoutez un, et note les connexions/déconnexions des appareils enregistrés.</p>
+<h2>Localisation</h2>
+<p>Sous Android 10 et 11, le système exige l'autorisation de localisation pour rechercher des appareils Bluetooth : Chauffo ne
+s'en sert alors que pour le radar. Si vous activez l'option « dernière position connue » (désactivée par défaut), Chauffo note
+où se trouvait votre téléphone au moment où un appareil enregistré se déconnecte. Dans la version Google Play, cela n'arrive
+que si l'app est ouverte ; dans la version GitHub, aussi app fermée si vous choisissez « Toujours autoriser ». Ces positions
+restent sur votre téléphone et ne sont jamais envoyées.</p>
+<h2>Photos et fichiers</h2>
+<p>La photo d'un appareil est prise par l'appareil photo du système ou choisie par vous, puis rangée dans l'espace privé de
+l'app. Une sauvegarde n'est créée que si vous l'exportez, à l'endroit que vous choisissez.</p>
+<h2>Publicité (version gratuite)</h2>
+<p>La version Google Play gratuite et la version GitHub peuvent afficher un interstitiel Unity Ads, seulement après une
+recherche réussie et jamais pendant une recherche. Le SDK n'est démarré qu'après votre choix ; Unity peut alors traiter
+l'identifiant publicitaire, des informations sur l'appareil, les interactions avec les publicités et une position approximative
+déduite de l'adresse IP (<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de Unity</a>).
+Vous pouvez changer votre choix à tout moment dans les réglages. L'achat « Premium » (Google Play) retire la publicité.</p>
+<h2>Achats</h2>
+<p>Les achats sont gérés par Google Play ; Chauffo ne reçoit aucune donnée de paiement.</p>
+<h2>Enfants</h2>
+<p>Chauffo ne s'adresse pas aux enfants de moins de 13 ans.</p>
+<h2>Vos droits</h2>
+<p>Toutes les données sont sur votre appareil : vous pouvez supprimer un appareil et son historique dans l'app, ou tout effacer
+en désinstallant l'app. Pour toute question : <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.</p>
+
+<hr id="en">
+<h1>Chauffo privacy policy</h1>
+<p><em>Effective 25 December 2026.</em></p>
+<p>Chauffo helps you find lost Bluetooth earbuds, watches, bands, speakers and tags: a hot/cold radar based on signal
+strength, ringing an earbud that is still connected, an optional last known place and a disconnection history. It is published
+by <strong>Barracud'Apps</strong> (<a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>) and covers the
+Android apps <code>be.barracudapps.chauffo</code> (Google Play) and <code>be.barracudapps.chauffo.github</code> (free GitHub
+version).</p>
+<h2>In short</h2>
+<ul>
+<li>No account, no server, no telemetry: your devices, photos, places and history stay on your phone.</li>
+<li>The radar listens to Bluetooth signals only while you use it, and stops when the app leaves the screen.</li>
+<li>The free version shows an occasional Unity Ads interstitial, after your choice (personalised or not).</li>
+</ul>
+<h2>Bluetooth</h2>
+<p>While the radar runs, Chauffo reads the advertised name, Bluetooth address and signal strength of nearby devices, only to
+show them to you. The “Nearby devices” permission is declared so that it is never used to locate you. Only the devices you save
+are kept, on your phone. Chauffo also reads the list of devices paired with your phone when you add one, and notes when saved
+devices connect or disconnect.</p>
+<h2>Location</h2>
+<p>On Android 10 and 11, the system requires the location permission to scan for Bluetooth devices: Chauffo then uses it only
+for the radar. If you turn on “last known place” (off by default), Chauffo notes where your phone was when a saved device
+disconnects. In the Google Play version this only happens while the app is open; in the GitHub version also with the app
+closed if you choose “Allow all the time”. These places stay on your phone and are never sent.</p>
+<h2>Photos and files</h2>
+<p>A device photo is taken with the system camera or picked by you, then stored in the app's private storage. A backup is only
+created if you export it, wherever you choose.</p>
+<h2>Advertising (free version)</h2>
+<p>The free Google Play version and the GitHub version may show a Unity Ads interstitial, only after a successful search and
+never during one. The SDK starts only after your choice; Unity may then process the advertising ID, device information, ad
+interactions and an approximate location derived from the IP address
+(<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's policy</a>). You can change your choice at
+any time in the settings. The “Premium” purchase (Google Play) removes ads.</p>
+<h2>Purchases</h2>
+<p>Purchases are handled by Google Play; Chauffo receives no payment data.</p>
+<h2>Children</h2>
+<p>Chauffo is not directed at children under 13.</p>
+<h2>Your rights</h2>
+<p>All data is on your device: you can delete a device and its history in the app, or erase everything by uninstalling the
+app. Questions: <a href="mailto:contact@barracudapps.com">contact@barracudapps.com</a>.</p>
+</main>
+</body>
+</html>
